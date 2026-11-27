@@ -4,8 +4,8 @@
   "is_source_of_truth": false,
   "source_of_truth": "notes/knowledge-graph.json",
   "derived_from": "notes/knowledge-graph.json",
-  "derived_from_version": "0.2.1",
-  "generated_at": "2026-09-28",
+  "derived_from_version": "0.2.2",
+  "generated_at": "2026-11-27",
   "derivation_rules": [
     "本文件由脚本从 notes/knowledge-graph.json 机械生成，未手工编辑；不要手工改它，要改请改源文件后重新生成。",
     "nodes：源文件全部条目收录，id / label / type / status 直接取自源文件的 id、实体+英文、类型、状态。",
@@ -60,7 +60,7 @@
       "id": "kg-endowed-personhood",
       "label": "被赋予的人格 / Endowed Personhood",
       "type": "原创概念",
-      "status": "Canonical"
+      "status": "Hypothesis"
     },
     {
       "id": "kg-architectural-stewardship",
@@ -91,6 +91,18 @@
       "label": "ὑπόστασις / hypostasis",
       "type": "传统术语",
       "status": "Translated"
+    },
+    {
+      "id": "kg-structural-sin",
+      "label": "结构之罪 / Structural Sin",
+      "type": "原创概念",
+      "status": "Hypothesis"
+    },
+    {
+      "id": "kg-complicity",
+      "label": "共犯结构 / Complicity",
+      "type": "原创概念",
+      "status": "Hypothesis"
     }
   ],
   "edges": [
@@ -158,6 +170,20 @@
       "target_literal": "ousia（本质）",
       "label": "ὑπόστασις 区别于 ousia（本质）",
       "note": "汉语对应「位格」「本体」「实质」之辨"
+    },
+    {
+      "source": "kg-structural-sin",
+      "relation": "区别于",
+      "target_literal": "个人罪责",
+      "label": "结构之罪 区别于 个人罪责",
+      "note": "结构之罪关注不义的系统性条件，共犯结构关注人参与和维持不义的行为关系"
+    },
+    {
+      "source": "kg-complicity",
+      "relation": "区别于",
+      "target_literal": "结构之罪",
+      "label": "共犯结构 区别于 结构之罪",
+      "note": "共犯结构关注人参与和维持不义的行为关系，结构之罪关注不义的系统性条件"
     }
   ]
 }
