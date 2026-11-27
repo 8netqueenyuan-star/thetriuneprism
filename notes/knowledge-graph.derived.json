@@ -4,7 +4,7 @@
   "is_source_of_truth": false,
   "source_of_truth": "notes/knowledge-graph.json",
   "derived_from": "notes/knowledge-graph.json",
-  "derived_from_version": "0.2.2",
+  "derived_from_version": "0.2.3",
   "generated_at": "2026-11-27",
   "derivation_rules": [
     "本文件由脚本从 notes/knowledge-graph.json 机械生成，未手工编辑；不要手工改它，要改请改源文件后重新生成。",
@@ -103,6 +103,30 @@
       "label": "共犯结构 / Complicity",
       "type": "原创概念",
       "status": "Hypothesis"
+    },
+    {
+      "id": "kg-savior-structure",
+      "label": "救主结构 / Savior Structure",
+      "type": "原创概念",
+      "status": "Hypothesis"
+    },
+    {
+      "id": "kg-interpretive-monopoly",
+      "label": "解释权垄断 / Interpretive Monopoly",
+      "type": "原创概念",
+      "status": "Hypothesis"
+    },
+    {
+      "id": "kg-moral-responsibility-displacement",
+      "label": "责任切割 / Moral Responsibility Displacement",
+      "type": "原创概念",
+      "status": "Hypothesis"
+    },
+    {
+      "id": "kg-digital-latin",
+      "label": "数字拉丁文 / Digital Latin",
+      "type": "原创概念",
+      "status": "Hypothesis"
     }
   ],
   "edges": [
@@ -184,6 +208,34 @@
       "target_literal": "结构之罪",
       "label": "共犯结构 区别于 结构之罪",
       "note": "共犯结构关注人参与和维持不义的行为关系，结构之罪关注不义的系统性条件"
+    },
+    {
+      "source": "kg-savior-structure",
+      "relation": "区别于",
+      "target_literal": "欣赏杰出领袖",
+      "label": "救主结构 区别于 欣赏杰出领袖",
+      "note": "判断关键在于它是否取得了本应属于神的终极地位"
+    },
+    {
+      "source": "kg-interpretive-monopoly",
+      "relation": "区别于",
+      "target_literal": "专业知识本身",
+      "label": "解释权垄断 区别于 专业知识本身",
+      "note": "必须考察信息控制、解释排他性和质疑渠道是否受到限制"
+    },
+    {
+      "source": "kg-moral-responsibility-displacement",
+      "relation": "区别于",
+      "target_literal": "主动辞职和合理的组织调整",
+      "label": "责任切割 区别于 主动辞职和合理的组织调整",
+      "note": "必须有证据支持决策权、责任义务和实际转移之间的关系"
+    },
+    {
+      "source": "kg-digital-latin",
+      "relation": "区别于",
+      "target_literal": "所有技术复杂性",
+      "label": "数字拉丁文 区别于 所有技术复杂性",
+      "note": "技术解释鸿沟只有在与信息控制、质疑受限或决策权不对等结合时，才可能演变为解释权问题"
     }
   ]
 }

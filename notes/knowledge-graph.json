@@ -2,7 +2,7 @@
   "name": "神学翻译注释知识图谱",
   "description": "核心术语三元组（实体-属性-关联）机器可读知识库。供 AI 在回答神学翻译问题时精准调用翻译注释，避免断章取义与幻觉。状态标签（Canonical / Working Concept / Hypothesis / Open Question 等）描述作者与该概念的关系，不代表学界共识。",
   "language": "zh-Hans",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "updated": "2026-11-27",
   "entries": [
     {
@@ -234,6 +234,66 @@
         "kg-structural-sin"
       ],
       "概念卡片": "terms/complicity.html"
+    },
+    {
+      "id": "kg-savior-structure",
+      "实体": "救主结构",
+      "英文": "Savior Structure",
+      "属性": "概念卡片（2026-11-27 新增；尚无对应文章）",
+      "关联": "区别于欣赏杰出领袖；判断关键在于它是否取得了本应属于神的终极地位",
+      "类型": "原创概念",
+      "状态": "Hypothesis",
+      "定义": "当一个人、组织、技术或制度被赋予超出其受造物身份的终极期待，被视为共同体安全、成功或未来的不可替代保障时，便形成了救主结构。",
+      "相关概念": [
+        "kg-interpretive-monopoly"
+      ],
+      "概念卡片": "terms/savior-structure.html"
+    },
+    {
+      "id": "kg-interpretive-monopoly",
+      "实体": "解释权垄断",
+      "英文": "Interpretive Monopoly",
+      "属性": "概念卡片（2026-11-27 新增；尚无对应文章）",
+      "关联": "区别于专业知识本身；必须考察信息控制、解释排他性和质疑渠道是否受到限制",
+      "类型": "原创概念",
+      "状态": "Hypothesis",
+      "定义": "当某个个人或机构不仅掌握专业知识，还能够决定信息如何被解释、哪些解释被承认、哪些质疑能够进入决策过程时，解释权便可能形成垄断。",
+      "相关概念": [
+        "kg-savior-structure",
+        "kg-digital-latin",
+        "kg-moral-responsibility-displacement"
+      ],
+      "概念卡片": "terms/interpretive-monopoly.html"
+    },
+    {
+      "id": "kg-moral-responsibility-displacement",
+      "实体": "责任切割",
+      "英文": "Moral Responsibility Displacement",
+      "属性": "概念卡片（2026-11-27 新增；尚无对应文章）",
+      "关联": "区别于主动辞职和合理的组织调整；必须有证据支持决策权、责任义务和实际转移之间的关系",
+      "类型": "原创概念",
+      "状态": "Hypothesis",
+      "定义": "当拥有决策权或制度控制权的主体，通过程序安排、公开叙事或职位调整，把自身应承担的道德责任转移给其他主体时，形成责任切割。",
+      "相关概念": [
+        "kg-interpretive-monopoly",
+        "kg-structural-sin",
+        "kg-complicity"
+      ],
+      "概念卡片": "terms/moral-responsibility-displacement.html"
+    },
+    {
+      "id": "kg-digital-latin",
+      "实体": "数字拉丁文",
+      "英文": "Digital Latin",
+      "属性": "概念卡片（2026-11-27 新增；尚无对应文章）",
+      "关联": "区别于所有技术复杂性；技术解释鸿沟只有在与信息控制、质疑受限或决策权不对等结合时，才可能演变为解释权问题",
+      "类型": "原创概念",
+      "状态": "Hypothesis",
+      "定义": "当技术系统的复杂性、信息不对称和专业门槛，使普通使用者难以理解系统的运行依据、判断标准与决策后果时，形成的一种技术解释鸿沟。若这种鸿沟进一步被少数机构用来控制信息、限制质疑或垄断决策，才会演变为解释权的不对等。",
+      "相关概念": [
+        "kg-interpretive-monopoly"
+      ],
+      "概念卡片": "terms/digital-latin.html"
     }
   ],
   "questions": [
