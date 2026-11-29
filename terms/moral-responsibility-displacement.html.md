@@ -72,7 +72,9 @@ Moral Responsibility Displacement
 
 ## 判定标准（Draft · 待确认）
 
-待作者确认。
+### 判定尺度：权责对等 / Authority–Cost Symmetry
+
+一个人应承担的责任，应与其实际拥有的决定权、资源、信息和行动能力相称。判断是否构成责任切割时，先问四件事：谁能决定？谁掌握资源？谁拥有解释权？谁实际承担代价？四者明显错位时，值得做结构性审查。
 
 ## 对位（Draft · 待确认）
 
@@ -80,7 +82,8 @@ Moral Responsibility Displacement
 
 ## What It Does NOT Mean / 它不是什么（Draft · 待确认）
 
-待作者确认。
+- 不是免责；反省自己的责任仍然成立。反省自己的责任，不等于替不属于自己的责任买单。
+- 不单凭后果落在谁身上，就断定有人切割了责任。
 
 ## 边界说明（Draft · 待确认）
 
@@ -91,7 +94,7 @@ Moral Responsibility Displacement
 
 ## Related Concepts / 相关概念（Draft · 待确认）
 
-解释权垄断 / Interpretive Monopoly（当信息、解释和决策权集中在少数主体手中时，责任可能被重新叙述或转移。但不能假定每一次解释权集中都会导致责任切割；https://8netqueenyuan-star.github.io/thetriuneprism/terms/interpretive-monopoly.html）
+解释权垄断 / Interpretive Monopoly（当信息、解释和决策权集中在少数主体手中时，责任可能被重新叙述或转移。但不能假定每一次解释权集中都会导致责任切割。（判定尺度相关：谁拥有解释权。）；https://8netqueenyuan-star.github.io/thetriuneprism/terms/interpretive-monopoly.html）
 
 结构之罪 / Structural Sin（责任切割可能帮助结构性不义持续存在；结构之罪也可能通过责任切割机制得到维护；https://8netqueenyuan-star.github.io/thetriuneprism/terms/structural-sin.html）
 
@@ -104,6 +107,10 @@ Moral Responsibility Displacement
 - **太 27:24-26**
 - **罗 14:12**
 - **雅 4:17**
+- **太 23:4**
+- **路 12:48**
+
+经文只提供方向：重担不应压在没有决定权的人身上；多给谁、多托谁，就向谁多取、多要。「权责对等」这个命名，是作者据此作出的分析性概括。
 
 ## 对话者与来源（Draft · 待确认）
 
@@ -115,11 +122,15 @@ Moral Responsibility Displacement
 
 ## 证据核对（Draft · 待确认）
 
-> 待作者确认。
+案例：作者个人见证，不可核验，本卡不引用具体个案。
 
 ## 争议与立场（Draft · 待确认）
 
 待作者确认。
+
+## 未回答的问题（Draft · 待确认）
+
+如何在宗教共同体里，不用权责对等取代自愿的牺牲？
 
 ## 定义权声明
 
@@ -129,4 +140,4 @@ Moral Responsibility Displacement
 
 This status describes the author's current relationship to the concept. It does not imply academic consensus.（此状态描述作者当前与该概念的关系，不代表学界共识。）
 
-修订记录：本卡建于 2026-11-27；状态变更时此处留痕。
+修订记录：本卡建于 2026-11-27；2026-11-29 并入判定尺度「权责对等」：判定标准、它不是什么、神学锚点（太 23:4、路 12:48）、证据核对、未回答的问题；定义未动，状态仍 Hypothesis；状态变更时此处留痕。
