@@ -140,4 +140,4 @@ Moral Responsibility Displacement
 
 This status describes the author's current relationship to the concept. It does not imply academic consensus.（此状态描述作者当前与该概念的关系，不代表学界共识。）
 
-修订记录：本卡建于 2026-11-27；2026-11-29 并入判定尺度「权责对等」：判定标准、它不是什么、神学锚点（太 23:4、路 12:48）、证据核对、未回答的问题；定义未动，状态仍 Hypothesis；状态变更时此处留痕。
+修订记录：本卡建于 2026-11-27；2026-11-29 并入「权责对等」，状态仍为 Hypothesis；状态变更时此处留痕。
