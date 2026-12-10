@@ -34,7 +34,7 @@ related_concepts:
 
 ## 2. 状态 | Status
 
-Hypothesis（假设）——目前缺少第二个案例，需继续检验。此状态只代表作者当前与该概念的关系，不代表学界共识。
+Hypothesis（假设）——圣经案例已有，尚缺现实案例的检验。此状态只代表作者当前与该概念的关系，不代表学界共识。
 
 ## 3. 一句话定义 | One-line Definition
 
@@ -72,7 +72,7 @@ Hypothesis（假设）——目前缺少第二个案例，需继续检验。此�
 ## 8. 关联概念 | Related Concepts
 
 - 上位：管家逻辑（文字提及，尚未建卡）——把资源理解为"受托的"，强调忠心、责任、交账；本卡是这一逻辑在传承上的应用。
-- 平级：否决权护城河（文字提及，尚未建卡）——用制度限制财富动用，保护持有者免于外部围猎；与本卡同属财富管家的制度与传承两面。消歧：否决权护城河不同于"管家的否决"；后者指人对系统生成的答案说"我看见了，我不接受"，是一个 AI 时代的主体性概念。两者只是都带"否决"二字，不能混成一个。
+- 平级：否决权护城河（文字提及，尚未建卡）——用制度限制财富动用，保护持有者免于外部围猎；与本卡同属财富管家的制度与传承两面。消歧：否决权护城河不同于[管家的否决](https://8netqueenyuan-star.github.io/thetriuneprism/terms/right-of-refusal.html)；后者指人对系统生成的答案说"我看见了，我不接受"，是一个 AI 时代的主体性概念。两者只是都带"否决"二字，不能混成一个。
 - 对照概念：王朝风险（文字提及，尚未建卡）——财富世袭使后代由能力养成者变为资源依赖者；这是本卡要对照、要避免的样子。
 - 下位：世代责任（已并入本卡，不单独立卡）——下一代是否具备承担责任的能力，是传承是否成立的判准。
 
@@ -91,7 +91,7 @@ Hypothesis（假设）——目前缺少第二个案例，需继续检验。此�
 
 - 来源（Source）：申命记 6:6-7；箴言 13:22；提摩太后书 1:5；历代志上 28-29；撒母耳记上 8:1-3。
 - 作者解释（Interpretation）：财富传承是资产、管理责任、使用原则、对他人的责任一并交接；下一代得到的应是一套管法，不只是一笔钱。
-- 假设（Hypothesis）：下一代具备忠心管理财富的能力，是传承是否成立的判准；目前缺少第二个案例，需继续检验。
+- 假设（Hypothesis）：下一代具备忠心管理财富的能力，是传承是否成立的判准；圣经案例已有，尚缺现实案例的检验。
 - 开放问题（Open Question）：品格能否被"传"？没有财富的家庭如何理解"传承"？
 
 ---
@@ -104,7 +104,7 @@ Stewardship-based Legacy
 
 ## 2. Status
 
-Hypothesis — the concept still lacks a second case and needs further testing. This status describes the author's current relationship to the concept; it does not imply academic consensus.
+Hypothesis — the biblical cases are in place; what is still missing is testing against real-world cases. This status describes the author's current relationship to the concept; it does not imply academic consensus.
 
 ## 3. One-line Definition
 
@@ -116,7 +116,7 @@ How do you pass on wealth without creating dependence on wealth?
 
 ## 5. What It Is
 
-1. One handover, four things: not only assets, but the responsibility of managing them, the principles for using them, and the responsibility toward others. What the next generation receives is a way of stewarding, not only a sum of money.
+1. One handover, and more than assets: the responsibility of managing them, the principles for using them, and the responsibility toward others. What the next generation receives is a way of stewarding, not only a sum of money.
 2. Whether the legacy holds depends on whether the next generation can carry it: whether they have the capacity to manage wealth faithfully. This is "generational responsibility," folded into this card as part of the concept itself — not a separate card, but the test of whether the handover worked.
 3. Teaching and example are how it travels: the words must first live in the parents' hearts, then be taught diligently to the children (Deut. 6:6-7); faith itself passes this way, from grandmother and mother to the next generation (2 Tim. 1:5).
 
@@ -142,7 +142,7 @@ Biblical case:
 ## 8. Related Concepts
 
 - Parent: Stewardship Logic (mentioned in text; card not yet built) — resources understood as entrusted, with faithfulness, responsibility, and accountability; this card applies that logic to legacy.
-- Peer: Veto Moat (mentioned in text; card not yet built) — using institutional limits on the use of wealth to protect the holder from outside predation; the institutional and legacy sides of stewarding wealth. Disambiguation: a veto moat is not the same as the "Steward's Refusal." The latter means a person looking at a system-generated answer and saying, "I see it, and I do not accept it" — a concept about human agency in the AI era. The two only share the word "veto" and must not be merged into one.
+- Peer: Veto Moat (mentioned in text; card not yet built) — using institutional limits on the use of wealth to protect the holder from outside predation; the institutional and legacy sides of stewarding wealth. Disambiguation: a veto moat is not the same as the "[Steward's Refusal](https://8netqueenyuan-star.github.io/thetriuneprism/terms/right-of-refusal.html)." The latter means a person looking at a system-generated answer and saying, "I see it, and I do not accept it" — a concept about human agency in the AI era. The two only share the word "veto" and must not be merged into one.
 - Contrast: Dynasty Risk (mentioned in text; card not yet built) — hereditary wealth turning descendants from people being formed in capability into people dependent on resources; the outcome this card sets itself against.
 - Subordinate: Generational Responsibility (folded into this card; no separate card) — whether the next generation has the capacity to bear responsibility is the test of whether the legacy holds.
 
@@ -161,20 +161,8 @@ Biblical case:
 
 - Source: Deuteronomy 6:6-7; Proverbs 13:22; 2 Timothy 1:5; 1 Chronicles 28-29; 1 Samuel 8:1-3.
 - Interpretation (author's): Passing on wealth means handing over assets, management responsibility, principles of use, and responsibility toward others together; what the next generation receives should be a way of stewarding, not only a sum of money.
-- Hypothesis: Whether the next generation has the capacity to manage wealth faithfully is the test of whether the legacy holds; a second case is still lacking and further testing is needed.
+- Hypothesis: Whether the next generation has the capacity to manage wealth faithfully is the test of whether the legacy holds; the biblical cases are in place, and testing against real-world cases is still missing.
 - Open Question: Can character be "passed on"? How should a family without wealth understand "legacy"?
-
----
-
-## 待核实 / 待作者确认
-
-- 第二个案例尚缺：本卡状态为 Hypothesis 的原因。第二个圣经案例或现实案例由作者提供或确认后，才能进入检验。
-- 管家逻辑与架构管家职分的关系：本卡按"不是同一张"处理（上位只写文字提及、不链）；最终是否另建管家逻辑卡或并入架构管家职分，待作者定。
-- 王朝风险、否决权护城河尚未建卡：对照与平级概念目前只写文字，链接待建卡后补。
-- 三本账（任务 A）建成后，是否在 B 卡相关概念中补链，由作者定。
-- 撒母耳的儿子作为对照案例：撒上 8:1-3 的经文说他们"不行他父亲的道，贪图财利，收受贿赂，屈枉正直"；本卡用此对照"职位传下去、品格没有传下去"，表述是否恰当，待作者确认。
-- 大卫交托殿的材料（代上 28-29）：大卫给所罗门的包括建殿的样式、材料与嘱托；本卡的表述以任务给定的范围为准，未自行扩充。
-- 定义权声明的措辞为本站惯用表述，待作者确认是否沿用。
 
 ## 修订记录
 
