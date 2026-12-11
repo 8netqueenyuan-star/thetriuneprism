@@ -4,7 +4,7 @@
   "is_source_of_truth": false,
   "source_of_truth": "notes/knowledge-graph.json",
   "derived_from": "notes/knowledge-graph.json",
-  "derived_from_version": "0.2.5",
+  "derived_from_version": "0.2.6",
   "generated_at": "2026-12-11",
   "derivation_rules": [
     "本文件由脚本从 notes/knowledge-graph.json 机械生成，未手工编辑；不要手工改它，要改请改源文件后重新生成。",
@@ -34,6 +34,12 @@
       "id": "kg-wealth-as-seed",
       "实体": "财富的种子",
       "关联原文": "财富是一种可以被重新投入的资源，价值在于它成就了什么，而不在于积累多少；撒下后怎么长不由撒种的人控制",
+      "原因": "非'区别于'型关系，按规则未生成边"
+    },
+    {
+      "id": "kg-three-ledgers",
+      "实体": "三本账",
+      "关联原文": "同一份财富的三个观察维度：财富账看获得与传承，责任账看使用与待人，永恒账看向神交账；三个账不是三个阶段，是同时存在的三个维度",
       "原因": "非'区别于'型关系，按规则未生成边"
     }
   ],
@@ -149,6 +155,12 @@
     {
       "id": "kg-wealth-as-seed",
       "label": "财富的种子 / Wealth as Seed",
+      "type": "原创概念",
+      "status": "Hypothesis"
+    },
+    {
+      "id": "kg-three-ledgers",
+      "label": "三本账 / Three Ledgers",
       "type": "原创概念",
       "status": "Hypothesis"
     }

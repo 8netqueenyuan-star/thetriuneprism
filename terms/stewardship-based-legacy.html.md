@@ -64,10 +64,12 @@ Hypothesis（假设）——圣经案例已有，尚缺现实案例的检验。�
 - 箴 13:22——善人给子孙遗留产业：继承本身是圣经肯定的做法，本卡不反对继承。
 - 提后 1:5——无伪之信先在外祖母罗以和母亲友妮基心里，后来也在提摩太心里：信心可以一代一代传下去，传承有圣经的先例。
 
+经文引文为和合本；英文引文为 ESV。
+
 圣经案例：
 
 - 大卫交托殿的材料给所罗门（代上 28-29）：大卫留给所罗门的不只是王位和材料，还有建殿的样式、吩咐和嘱托；交接的是责任和蓝图，不只是资产。
-- 对照——撒母耳的儿子（撒上 8:1-3）：撒母耳立儿子作士师，他们却不行他的道，贪图财利，收受贿赂，屈枉正直；职位传下去了，品格和道路没有传下去，传承在这一点上断了。
+- 对照——撒母耳的儿子（撒上 8:1-3）：撒母耳立儿子作士师，他们却不行他的道，贪图财利，收受贿赂，屈枉正直（和合本）；职位传下去了，品格和道路没有传下去，传承在这一点上断了。
 
 ## 8. 关联概念 | Related Concepts
 
@@ -134,10 +136,12 @@ Scripture:
 - Proverbs 13:22 — a good person leaves an inheritance to their children's children: inheritance itself is affirmed in Scripture, so this card does not oppose it.
 - 2 Timothy 1:5 — the sincere faith that lived first in grandmother Lois and mother Eunice came also to live in Timothy: faith can pass from one generation to the next, so legacy has a biblical precedent.
 
+Scripture quotations are from the Chinese Union Version (和合本); English quotations are from the ESV.
+
 Biblical case:
 
 - David entrusting the temple materials to Solomon (1 Chron. 28-29): David left Solomon not only the throne and the materials, but the pattern, the charge, and the commission — what was handed over was responsibility and a blueprint, not only assets.
-- Contrast — the sons of Samuel (1 Sam. 8:1-3): Samuel made his sons judges, but they did not walk in his ways; they turned aside after gain, took bribes, and perverted justice. The office was passed down, but the character and the way were not, and the legacy broke at exactly that point.
+- Contrast — the sons of Samuel (1 Sam. 8:1-3): Samuel made his sons judges, but they did not walk in his ways; they turned aside after gain, took bribes, and perverted justice (ESV). The office was passed down, but the character and the way were not, and the legacy broke at exactly that point.
 
 ## 8. Related Concepts
 

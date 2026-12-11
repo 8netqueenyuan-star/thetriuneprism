@@ -63,12 +63,16 @@ Hypothesis（假设）——比喻性分析概念，非圣经术语；圣经比�
 经文：
 
 - 可 4:26-29——撒种的人撒种之后，种子发芽生长，他却不知道怎么长：成长不由撒种的人控制，撒种的人只负责撒下。
-- 约 12:24——一粒麦子不落在地里死了，仍旧是一粒；若是死了，就结出许多子粒：种子要先交出去、"死去"，才能结果；价值在结果，不在保存。
-- 林后 9:6-10——"少种的少收，多种的多收"——但这段的语境是对耶路撒冷穷圣徒的供给，不是投资承诺；保罗说的是神使人"凡事常常充足，能多行各样善事"，不是"给得越多、收得越多"的回报公式。
+- 约 12:24——一粒麦子不落在地里死了，仍旧是一粒；若是死了，就结出许多子粒（和合本）：种子要先交出去、"死去"，才能结果；价值在结果，不在保存。
+- 林后 9:6-10——"少种的少收，多种的多收"（和合本）——但这段的语境是对耶路撒冷穷圣徒的供给，不是投资承诺；保罗说的是神使人"凡事常常充足，能多行各样善事"，不是"给得越多、收得越多"的回报公式。
+
+经文引文为和合本；英文引文为 ESV。
+
+限定：约 12:24 原指基督之死，可 4:26-29 原指神的国；本卡借用其结构，非直接论述。
 
 圣经案例：
 
-- 大卫献殿（代上 29:14）："我算什么，我的民算什么，竟能如此乐意奉献？因为万物都从你而来，我们把从你而得的献给你。"——为什么选它：大卫献上的是已经领受的东西，奉献是把从神得的再交还，不是拿出去换更多回来；这正是"种子"与"投资"的区别。
+- 大卫献殿（代上 29:14）："我算什么，我的民算什么，竟能如此乐意奉献？因为万物都从你而来，我们把从你而得的献给你。"（和合本）——为什么选它：大卫献上的是已经领受的东西，奉献是把从神得的再交还，不是拿出去换更多回来；这正是"种子"与"投资"的区别。
 
 ## 8. 关联概念 | Related Concepts
 
@@ -131,12 +135,16 @@ Besides being "kept," what can wealth be used to build?
 Scripture:
 
 - Mark 4:26-29 — after the sower sows, the seed sprouts and grows, and he does not know how: growth is not under the sower's control; the sower's part is only to sow.
-- John 12:24 — unless a grain of wheat falls into the earth and dies, it remains alone; but if it dies, it bears much fruit: a seed must first be given away — must "die" — before it can bear fruit; the value is in the fruit, not in being kept.
-- 2 Corinthians 9:6-10 — "whoever sows sparingly will also reap sparingly, and whoever sows bountifully will also reap bountifully" — but the context is provision for the poor saints in Jerusalem, not an investment promise; Paul's point is that God makes people "abound in every good work," not a "give more, get more" return formula.
+- John 12:24 — unless a grain of wheat falls into the earth and dies, it remains alone; but if it dies, it bears much fruit (ESV): a seed must first be given away — must "die" — before it can bear fruit; the value is in the fruit, not in being kept.
+- 2 Corinthians 9:6-10 — "whoever sows sparingly will also reap sparingly, and whoever sows bountifully will also reap bountifully" (ESV) — but the context is provision for the poor saints in Jerusalem, not an investment promise; Paul's point is that God makes people "abound in every good work," not a "give more, get more" return formula.
+
+Scripture quotations are from the Chinese Union Version (和合本); English quotations are from the ESV.
+
+Scope: John 12:24 speaks of Christ's death, and Mark 4:26-29 of the kingdom of God; this card borrows their structure, it does not present them as direct teaching on wealth.
 
 Biblical case:
 
-- David's offering for the temple (1 Chron. 29:14): "But who am I, and what is my people, that we should be able thus to offer willingly? For all things come from you, and of your own have we given you." — Why this case: David offered what had already been received; giving was returning to God what came from God, not putting something out to get more back. That is exactly the difference between "seed" and "investment."
+- David's offering for the temple (1 Chron. 29:14): "But who am I, and what is my people, that we should be able thus to offer willingly? For all things come from you, and of your own have we given you." (ESV) — Why this case: David offered what had already been received; giving was returning to God what came from God, not putting something out to get more back. That is exactly the difference between "seed" and "investment."
 
 ## 8. Related Concepts
 

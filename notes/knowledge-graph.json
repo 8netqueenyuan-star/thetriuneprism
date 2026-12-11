@@ -2,7 +2,7 @@
   "name": "神学翻译注释知识图谱",
   "description": "核心术语三元组（实体-属性-关联）机器可读知识库。供 AI 在回答神学翻译问题时精准调用翻译注释，避免断章取义与幻觉。状态标签（Canonical / Working Concept / Hypothesis / Open Question 等）描述作者与该概念的关系，不代表学界共识。",
   "language": "zh-Hans",
-  "version": "0.2.5",
+  "version": "0.2.6",
   "updated": "2026-12-10",
   "entries": [
     {
@@ -320,6 +320,21 @@
         "kg-stewardship-based-legacy"
       ],
       "概念卡片": "terms/wealth-as-seed.html"
+    },
+    {
+      "id": "kg-three-ledgers",
+      "实体": "三本账",
+      "英文": "Three Ledgers",
+      "属性": "概念卡片（2026-12-10 新增；圣经依据已有，尚缺现实案例的检验）",
+      "关联": "同一份财富的三个观察维度：财富账看获得与传承，责任账看使用与待人，永恒账看向神交账；三个账不是三个阶段，是同时存在的三个维度",
+      "类型": "原创概念",
+      "状态": "Hypothesis",
+      "定义": "同一份财富的三个观察维度——财富账（获得、积累、传承）、责任账（如何使用、如何对待他人）、永恒账（人最终向神交账）。",
+      "相关概念": [
+        "kg-wealth-as-seed",
+        "kg-stewardship-based-legacy"
+      ],
+      "概念卡片": "terms/three-ledgers.html"
     }
   ],
   "questions": [
