@@ -40,7 +40,7 @@ Hypothesis（假设）——作者的分析工具，非圣经原文三分法，�
 
 ## 3. 一句话定义 | One-line Definition
 
-同一份财富的三个观察维度——财富账（获得、积累、传承）、责任账（如何使用、如何对待他人）、永恒账（人最终向神交账）。这是一个省察透镜，不是圣经原文的三分法。
+同一份财富的三个观察维度——财富账（怎么来、有多少、现在握着什么）；责任账（如何使用、如何交接、如何对待他人）；永恒账（人最终向神交账）。这是一个省察透镜，不是圣经原文的三分法。
 
 ## 4. 回答的问题 | The Question It Answers
 
@@ -48,7 +48,7 @@ Hypothesis（假设）——作者的分析工具，非圣经原文三分法，�
 
 ## 5. 是什么 | What It Is
 
-1. 一份财富，三个账：财富账看它怎么来、攒了多少、传给谁；责任账看它怎么用、对别人怎么样；永恒账看人最终向神交账。
+1. 财富账看它怎么来、有多少、现在握着什么；责任账看它怎么用、怎么交接、对别人怎么样；永恒账看人最终向神交账。
 2. 三个账不是三个先后发生的阶段，是同一份财富同时存在的三个维度——你随时可以从任一账看它。
 3. 这是一个省察透镜：它帮你看见数字之外的东西，而不是帮你算账。
 
@@ -62,7 +62,7 @@ Hypothesis（假设）——作者的分析工具，非圣经原文三分法，�
 
 经文：
 
-- 路 16:10-12——"人在最小的事上忠心，在大事上也忠心"（和合本）：小事上的忠心，就是财富账与责任账的交汇处；怎么对待手里的钱，显明人能不能被托付更大的事。
+- 路 16:10-12——"人在最小的事上忠心，在大事上也忠心"（和合本）：作者解释：小事上的忠心，就是财富账与责任账的交汇处；怎么对待手里的钱，显明人能不能被托付更大的事。
 - 罗 14:12——"这样看来，我们各人必要将自己的事在神面前说明"（和合本）：交账的对象是神，不是人；永恒账的账本不在人手里。
 - 西 2:14——"又涂抹了在律例上所写攻击我们、有碍于我们的字据，把它撤去，钉在十字架上"（和合本）：人不能靠自己结清那张账；是基督涂抹了它。
 - 弗 2:8-10——"你们得救是本乎恩，也因着信；这并不是出于自己，乃是神所赐的；也不是出于行为，免得有人自夸。我们原是他的工作，在基督耶稣里造成的，为要叫我们行善，就是神所预备叫我们行的"（和合本）：得救是本乎恩，善行是果子，不是填账的功德。
@@ -73,13 +73,13 @@ Hypothesis（假设）——作者的分析工具，非圣经原文三分法，�
 
 圣经案例：
 
-- 愚昧的富农夫（路 12:15-21）：他拆了仓房、盖更大的，只对自己说"灵魂哪，你有许多财物积存，可作多年的费用，只管安安乐乐地吃喝快乐吧"；神却对他说："无知的人哪，今夜必要你的灵魂；你所预备的要归谁呢？"（路 12:20，和合本）——为什么选它：他的财富账是满的，责任账和永恒账是空的；他只有财富账，没有责任账和永恒账。
+- 愚昧的富农夫（路 12:15-21）：他拆了仓房、盖更大的，只对自己说"灵魂哪，你有许多财物积存，可作多年的费用，只管安安逸逸地吃喝快乐吧"；神却对他说："无知的人哪，今夜必要你的灵魂；你所预备的要归谁呢？"（路 12:20，和合本）——为什么选它：他只有财富账，责任账和永恒账是空的——"为自己积财，在神面前却不富足"（路 12:21，和合本），说的就是这个样子。
 
 ## 8. 关联概念 | Related Concepts
 
 - 上位：管家逻辑（文字提及，尚未建卡）——把资源理解为"受托的"，强调忠心、责任、交账；本卡是这一逻辑在看财富时的应用。
-- 下位：[财富的种子](https://8netqueenyuan-star.github.io/thetriuneprism/terms/wealth-as-seed.html)（财富账）——财富账看的是这份财富怎么来、怎么用；"财富的种子"讲的就是财富作为可再投入的资源，在使用中成就了什么。
-- 下位：[管家式传承](https://8netqueenyuan-star.github.io/thetriuneprism/terms/stewardship-based-legacy.html)（责任账）——责任账看的是财富怎么用、对别人怎么样；"管家式传承"讲的就是把管理责任、使用原则和对他人的责任一并交接。
+- 下位：[管家式传承](https://8netqueenyuan-star.github.io/thetriuneprism/terms/stewardship-based-legacy.html)（责任账）——责任账看的是财富怎么用、怎么交接、对别人怎么样；"管家式传承"讲的就是交接：把管理责任、使用原则和对他人的责任一并交接。
+- 贯穿三账：[财富的种子](https://8netqueenyuan-star.github.io/thetriuneprism/terms/wealth-as-seed.html)——这个问题在三本账里每一本都会遇到：来源（财富账）、使用（责任账）、最终交账（永恒账）。"财富的种子"讲的就是财富作为可再投入的资源，在使用中成就了什么。
 - 本卡维度：永恒账（文字提及，无独立卡）——人最终向神交账；这是本卡的第三个维度，不是另一张卡。
 
 ## 9. 尚未回答 | What It Has Not Yet Answered
@@ -88,7 +88,7 @@ Hypothesis（假设）——作者的分析工具，非圣经原文三分法，�
 
 ## 10. 实体–属性–关系三元组 | Entity–Attribute–Relation Triads
 
-- [实体] 财富 → [属性] 同一份财富的三个观察维度 → [关联] 财富账看获得与传承，责任账看使用与待人，永恒账看向神交账。
+- [实体] 财富 → [属性] 同一份财富的三个观察维度 → [关联] 财富账看来源与持有，责任账看使用、交接与待人，永恒账看向神交账。
 - [实体] 交账 → [属性] 各人要向神交账（罗 14:12） → [关联] 永恒账的账本不在人手里，也不是人自己结清的（西 2:14）。
 - [实体] 善行 → [属性] 本乎恩得救之后的果子（弗 2:8-10） → [关联] 区别于靠善行填满的功德账本。
 
@@ -113,7 +113,7 @@ Hypothesis — the author's analytical tool, not a threefold division from the b
 
 ## 3. One-line Definition
 
-Three ways of looking at one and the same wealth — the wealth ledger (how it is gained, accumulated, and passed on), the responsibility ledger (how it is used, and how others are treated), and the eternal ledger (that a person will finally give an account to God). This is a lens for examination, not a threefold division from the biblical text.
+Three ways of looking at one and the same wealth — the wealth ledger (where it comes from, how much there is, and what is now held); the responsibility ledger (how it is used, how it is handed over, and how others are treated); the eternal ledger (that a person will finally give an account to God). This is a lens for examination, not a threefold division from the biblical text.
 
 ## 4. The Question It Answers
 
@@ -121,7 +121,7 @@ By what measure should I look at a fortune, and not only at its number?
 
 ## 5. What It Is
 
-1. One wealth, three ledgers: the wealth ledger looks at how it came, how much was accumulated, and to whom it passes; the responsibility ledger looks at how it is used and how others are treated; the eternal ledger looks at the account a person will finally give to God.
+1. The wealth ledger looks at where it came from, how much there is, and what is now held; the responsibility ledger looks at how it is used, how it is handed over, and how others are treated; the eternal ledger looks at the account a person will finally give to God.
 2. The three ledgers are not three stages that happen one after another; they are three dimensions of one and the same wealth, present at the same time — you can look at it from any one of them at any moment.
 3. This is a lens for examination: it helps you see what lies beyond the number, not to keep the books for you.
 
@@ -135,7 +135,7 @@ By what measure should I look at a fortune, and not only at its number?
 
 Scripture:
 
-- Luke 16:10-12 — "One who is faithful in a very little is also faithful in much" (ESV): faithfulness in small things is where the wealth ledger and the responsibility ledger meet; how a person handles the money in hand shows whether they can be entrusted with greater things.
+- Luke 16:10-12 — "One who is faithful in a very little is also faithful in much" (ESV): Author's interpretation: faithfulness in small things is where the wealth ledger and the responsibility ledger meet; how a person handles the money in hand shows whether they can be entrusted with greater things.
 - Romans 14:12 — "So then each of us will give an account of himself to God" (ESV): the account is given to God, not to people; the eternal ledger is not kept in human hands.
 - Colossians 2:14 — "by canceling the record of debt that stood against us with its legal demands. This he set aside, nailing it to the cross" (ESV): no one settles that account by themselves; it is Christ who canceled it.
 - Ephesians 2:8-10 — "For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast. For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them" (ESV): salvation is by grace; good works are the fruit, not merit entered into the ledger.
@@ -146,13 +146,13 @@ Note on the Scriptures: "ledger" is a metaphor. Romans 14:12 speaks of giving an
 
 Biblical case:
 
-- The rich fool (Luke 12:15-21): he tore down his barns and built bigger ones, and said to himself, "Soul, you have ample goods laid up for many years; relax, eat, drink, be merry" — but God said to him, "Fool! This night your soul is required of you, and the things you have prepared, whose will they be?" (Luke 12:20, ESV) — Why this case: his wealth ledger was full, and his responsibility ledger and his eternal ledger were empty; he had only the wealth ledger, and neither the responsibility ledger nor the eternal ledger.
+- The rich fool (Luke 12:15-21): he tore down his barns and built bigger ones, and said to himself, "Soul, you have ample goods laid up for many years; relax, eat, drink, be merry" — but God said to him, "Fool! This night your soul is required of you, and the things you have prepared, whose will they be?" (Luke 12:20, ESV) — Why this case: he had only the wealth ledger, and his responsibility ledger and his eternal ledger were empty — "one who lays up treasure for himself and is not rich toward God" (Luke 12:21, ESV) is exactly what that looks like.
 
 ## 8. Related Concepts
 
 - Parent: Stewardship Logic (mentioned in text; card not yet built) — resources understood as entrusted, with faithfulness, responsibility, and accountability; this card applies that logic to the way wealth is looked at.
-- Subordinate: [Wealth as Seed](https://8netqueenyuan-star.github.io/thetriuneprism/terms/wealth-as-seed.html) (the wealth ledger) — the wealth ledger looks at how wealth comes and how it is used; "Wealth as Seed" is about wealth as a resource that can be put back to work, accomplishing something in its use.
-- Subordinate: [Stewardship-based Legacy](https://8netqueenyuan-star.github.io/thetriuneprism/terms/stewardship-based-legacy.html) (the responsibility ledger) — the responsibility ledger looks at how wealth is used and how others are treated; "Stewardship-based Legacy" is about handing over the responsibility of managing, the principles of use, and the responsibility toward others together.
+- Subordinate: [Stewardship-based Legacy](https://8netqueenyuan-star.github.io/thetriuneprism/terms/stewardship-based-legacy.html) (the responsibility ledger) — the responsibility ledger looks at how wealth is used, how it is handed over, and how others are treated; "Stewardship-based Legacy" is about the handover: handing over the responsibility of managing, the principles of use, and the responsibility toward others together.
+- Across all three ledgers: [Wealth as Seed](https://8netqueenyuan-star.github.io/thetriuneprism/terms/wealth-as-seed.html) — this question comes up in every one of the three ledgers: source (the wealth ledger), use (the responsibility ledger), and the final account (the eternal ledger). "Wealth as Seed" is about wealth as a resource that can be put back to work, accomplishing something in its use.
 - A dimension of this card: the eternal ledger (mentioned in text; no separate card) — a person will finally give an account to God; this is the third dimension of this card, not another card.
 
 ## 9. What It Has Not Yet Answered
@@ -161,7 +161,7 @@ Biblical case:
 
 ## 10. Entity–Attribute–Relation Triads
 
-- [Entity] Wealth → [Attribute] one wealth, three ways of looking at it → [Relation] the wealth ledger looks at gain and legacy, the responsibility ledger at use and treatment of others, the eternal ledger at the account given to God.
+- [Entity] Wealth → [Attribute] one wealth, three ways of looking at it → [Relation] the wealth ledger looks at source and holdings, the responsibility ledger at use, handover, and treatment of others, the eternal ledger at the account given to God.
 - [Entity] Giving an account → [Attribute] each person will give an account of himself to God (Rom. 14:12) → [Relation] the eternal ledger is not in human hands, nor settled by the person himself (Col. 2:14).
 - [Entity] Good works → [Attribute] the fruit of salvation by grace (Eph. 2:8-10) → [Relation] distinct from a merit account filled up by good works.
 
@@ -174,4 +174,4 @@ Biblical case:
 
 ## 修订记录
 
-本卡建于 2026-12-10；状态变更时此处留痕。
+本卡建于 2026-12-10；2026-12-12 修订定义（财富账看来源与持有，交接归入责任账；财富的种子改为贯穿三账）；状态变更时此处留痕。
