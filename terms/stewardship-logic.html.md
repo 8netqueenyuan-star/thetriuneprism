@@ -93,35 +93,42 @@ Hypothesis（假设）——"管家"是圣经角色，"管家逻辑"作为与"�
 
 经文引文为和合本；英文引文为 ESV。
 
-经文说明：诗 24:1、路 16:10-12 直接讲所有权与钱财上的忠心；林前 4:2 原讲使徒的职分，彼前 4:10 原讲恩赐的服事，太 25:14-30 是天国的比喻——本卡借用其"受托—忠心—交账"的结构，非直接论述。
+经文说明：诗 24:1、路 16:10-12 直接讲所有权与钱财上的忠心；林前 4:2 原讲使徒的职分，彼前 4:10 原讲恩赐的服事，太 25:14-30 是天国的比喻——本卡借用其"受托—忠心—交账"的结构，非直接论述。路 16:1-8 整段比喻的主旨有争议，本卡只取 16:2"交账是管家身份自带"这一点。
 
 圣经案例：
 
 - 约瑟（创 39:4-9）："在这家里没有比我大的；并且他没有留下一样不交给我，只留下了你，因为你是他的妻子。我怎能作这大恶，得罪神呢？"（创 39:9，和合本）——为什么选它：主人把一切交在他手里，他有极大权柄，却清楚知道哪里是主人的界限；他拒绝的理由最终不是怕主人，而是"得罪神"。
-- 对照案例：不忠的管家（路 16:1-2）："把你所经管的交代明白，因你不能再作我的管家"（路 16:2，和合本）——交账是管家身份本身的一部分：不是出了事才交账，是管家这个身份自带交账。
+- 对照案例：不忠的管家（路 16:1-2）："把你所经管的交代明白，因你不能再作我的管家了"（路 16:2，和合本）——交账是管家身份本身的一部分：不是出了事才交账，是管家这个身份自带交账。
 
-## 8. 关联概念 | Related Concepts
+## 8. 对照：所有权逻辑 | Ownership Logic
+
+- 定义：把资源理解为"我的"，强调控制、占有和支配；资源成为个人控制权的延伸。
+- 不一定是错的：合法劳动与私有财产需要清楚的权属边界；危险在于把"我能管理"误认为"我最终拥有"。
+- 圣经画面：路 12:17-19——富农夫一连说"我的出产""我的仓房""我的粮食"："我的出产没有地方收藏，怎么办呢？……要把我的仓房拆了，另盖更大的，在那里好收藏我一切的粮食和财物"（路 12:17-18，和合本）。本卡借用其语言画面，非直接论述。
+- 本小节是管家逻辑的对照面，不另立卡。
+
+## 9. 关联概念 | Related Concepts
 
 - 应用（下位）：[管家式传承](https://8netqueenyuan-star.github.io/thetriuneprism/terms/stewardship-based-legacy.html)——管家逻辑在传承上的应用：交接的不只是资产，还有管理责任、使用原则和对他人的责任。
 - 应用（下位）：[财富的种子](https://8netqueenyuan-star.github.io/thetriuneprism/terms/wealth-as-seed.html)——管家逻辑在财富使用上的应用：财富是可再投入的资源，价值在于它成就了什么。
 - 框架：[三本账](https://8netqueenyuan-star.github.io/thetriuneprism/terms/three-ledgers.html)——本卡是三本账共同的前提：先回答"这笔钱到底是谁的"，才谈得上用三个账看它。
-- 对照：所有权逻辑（本卡内一节，无独立卡）——"这是我的"，资源成为个人控制权的延伸；与本卡成对出现，不另立卡。
+- 对照：所有权逻辑（见上节，本卡内对照一节，无独立卡）——"这是我的"，资源成为个人控制权的延伸；与本卡成对出现，不另立卡。
 - 消歧：[架构管家职分](https://8netqueenyuan-star.github.io/thetriuneprism/terms/architectural-stewardship.html)——对象是 AI 系统；本卡的对象是资源。
 - 消歧：[管家的否决](https://8netqueenyuan-star.github.io/thetriuneprism/terms/right-of-refusal.html)——人对系统生成答案的拒绝接受；本卡讲资源与托付。
 - 文字提及：否决权护城河、王朝风险、善意复利的边界（均未建卡）。
 
-## 9. 尚未回答 | What It Has Not Yet Answered
+## 10. 尚未回答 | What It Has Not Yet Answered
 
 - "神是终极所有者"与"法律上的所有权"在现实决策中如何分工？判准是什么？
 - 对不认同这一前提的人，管家逻辑如何成为可对话的分析框架，而不是预设了结论？
 
-## 10. 实体–属性–关系三元组 | Entity–Attribute–Relation Triads
+## 11. 实体–属性–关系三元组 | Entity–Attribute–Relation Triads
 
 - [实体] 资源 → [属性] 受托的，不是终极所有的（诗 24:1） → [关联] 人是管理者；对照所有权逻辑的"这是我的"。
 - [实体] 管家 → [属性] 被要求的是忠心（林前 4:2） → [关联] 三要素忠心、责任、交账；交账是身份的一部分（路 16:2）。
 - [实体] 恩赐与资源 → [属性] 都是托付，用来服事他人（彼前 4:10） → [关联] 资源成为责任关系的媒介，不是个人控制权的延伸。
 
-## 11. 引用格式 | Cite As
+## 12. 引用格式 | Cite As
 
 - 来源（Source）：诗篇 24:1；路加福音 16:10-12、16:1-2；哥林多前书 4:2；马太福音 25:14-30；彼得前书 4:10；创世记 39:4-9；使徒行传 5:4。
 - 作者解释（Interpretation）：把资源理解为"受托的"——人是管理者，不是终极所有者；三要素是忠心、责任、交账；与"所有权逻辑"成对。
@@ -172,35 +179,42 @@ Scripture:
 
 Scripture quotations are from the Chinese Union Version (和合本); English quotations are from the ESV.
 
-Note on the Scriptures: Psalm 24:1 and Luke 16:10-12 speak directly of ownership and faithfulness with money; 1 Corinthians 4:2 originally concerns apostolic ministry, 1 Peter 4:10 the serving use of gifts, and Matthew 25:14-30 is a parable of the kingdom — this card borrows their "entrusted — faithful — accountable" structure; it is not a direct exposition of them.
+Note on the Scriptures: Psalm 24:1 and Luke 16:10-12 speak directly of ownership and faithfulness with money; 1 Corinthians 4:2 originally concerns apostolic ministry, 1 Peter 4:10 the serving use of gifts, and Matthew 25:14-30 is a parable of the kingdom — this card borrows their "entrusted — faithful — accountable" structure; it is not a direct exposition of them. The thrust of the parable in Luke 16:1-8 as a whole is disputed; this card takes only the one point from 16:2 — that giving an account is built into what a steward is.
 
 Biblical case:
 
 - Joseph (Gen. 39:4-9): "He is not greater in this house than I am, nor has he kept back anything from me except yourself, because you are his wife. How then can I do this great wickedness and sin against God?" (Gen. 39:9, ESV) — Why this case: his master put everything in his hand and he held great authority, yet he knew exactly where his master's boundary lay; his reason for refusing was finally not fear of his master, but "sin against God."
 - Contrast case: the dishonest manager (Luke 16:1-2): "Turn in the account of your management, for you can no longer be manager" (Luke 16:2, ESV) — giving an account is part of what being a steward is: the account is not demanded only when something goes wrong; the identity itself carries it.
 
-## 8. Related Concepts
+## 8. Contrast: Ownership Logic
+
+- Definition: resources understood as "mine," emphasizing control, possession, and dominion; resources become an extension of personal control.
+- Not necessarily wrong: legitimate labor and private property need clear boundaries of ownership; the danger is mistaking "I can manage it" for "I ultimately own it."
+- A biblical picture: Luke 12:17-19 — the rich fool says "my crops," "my barns," "my grain" in one breath: "What shall I do, for I have nowhere to store my crops? ... I will tear down my barns and build larger ones, and there I will store all my grain and my goods" (Luke 12:17-18, ESV). This card borrows the language picture; it is not a direct exposition of the passage.
+- This section is the contrast face of stewardship logic; it is not built as a separate card.
+
+## 9. Related Concepts
 
 - Application (subordinate): [Stewardship-based Legacy](https://8netqueenyuan-star.github.io/thetriuneprism/terms/stewardship-based-legacy.html) — stewardship logic applied to legacy: what is handed over is not only assets, but the responsibility of managing, the principles of use, and the responsibility toward others.
 - Application (subordinate): [Wealth as Seed](https://8netqueenyuan-star.github.io/thetriuneprism/terms/wealth-as-seed.html) — stewardship logic applied to the use of wealth: wealth is a resource that can be put back to work, and its value lies in what it accomplishes.
 - Framework: [Three Ledgers](https://8netqueenyuan-star.github.io/thetriuneprism/terms/three-ledgers.html) — this card is the shared premise of the Three Ledgers: first answer "whose money is it, really?" and only then look at it through three ledgers.
-- Contrast: Ownership Logic (a section within this card; no separate card) — "this is mine," resources as an extension of personal control; it appears paired with this card and is not built as its own card.
+- Contrast: Ownership Logic (see the section above; a contrast section within this card, no separate card) — "this is mine," resources as an extension of personal control; it appears paired with this card and is not built as its own card.
 - Disambiguation: [Architectural Stewardship](https://8netqueenyuan-star.github.io/thetriuneprism/terms/architectural-stewardship.html) — its object is AI systems; this card's object is resources.
 - Disambiguation: [Steward's Refusal](https://8netqueenyuan-star.github.io/thetriuneprism/terms/right-of-refusal.html) — a person's refusal to accept a system-generated answer; this card is about resources and entrustment.
 - Mentioned in text: Veto Moat, Dynasty Risk, the Boundary of Compounding Goodwill (none built as cards yet).
 
-## 9. What It Has Not Yet Answered
+## 10. What It Has Not Yet Answered
 
 - How do "God is the ultimate owner" and legal ownership divide the work in real decisions? By what test?
 - For someone who does not share this premise, how can stewardship logic become a framework for conversation, rather than a conclusion assumed in advance?
 
-## 10. Entity–Attribute–Relation Triads
+## 11. Entity–Attribute–Relation Triads
 
 - [Entity] Resources → [Attribute] entrusted, not ultimately owned (Ps. 24:1) → [Relation] the person is a manager; set against ownership logic's "this is mine."
 - [Entity] The steward → [Attribute] what is required is faithfulness (1 Cor. 4:2) → [Relation] the three elements — faithfulness, responsibility, accountability; the account is part of the identity (Luke 16:2).
 - [Entity] Gifts and resources → [Attribute] both are an entrustment, for serving others (1 Pet. 4:10) → [Relation] resources become a medium of responsible relationship, not an extension of personal control.
 
-## 11. Cite As
+## 12. Cite As
 
 - Source: Psalm 24:1; Luke 16:10-12, 16:1-2; 1 Corinthians 4:2; Matthew 25:14-30; 1 Peter 4:10; Genesis 39:4-9; Acts 5:4.
 - Interpretation (author's): Resources understood as entrusted — the person is a manager, not the ultimate owner; the three elements are faithfulness, responsibility, and accountability; paired with "Ownership Logic."
@@ -209,4 +223,4 @@ Biblical case:
 
 ## 修订记录
 
-本卡建于 2026-12-13；状态变更时此处留痕。
+本卡建于 2026-12-13；同日修订（新增"对照：所有权逻辑"一节、路 16:1-2 说明补注）；状态变更时此处留痕。

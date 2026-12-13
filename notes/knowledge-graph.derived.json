@@ -4,7 +4,7 @@
   "is_source_of_truth": false,
   "source_of_truth": "notes/knowledge-graph.json",
   "derived_from": "notes/knowledge-graph.json",
-  "derived_from_version": "0.2.8",
+  "derived_from_version": "0.2.9",
   "generated_at": "2026-12-13",
   "derivation_rules": [
     "本文件由脚本从 notes/knowledge-graph.json 机械生成，未手工编辑；不要手工改它，要改请改源文件后重新生成。",
