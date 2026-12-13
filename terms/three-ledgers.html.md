@@ -8,10 +8,11 @@ status: "Hypothesis"
 #   exercised_in / exercises —— A exercised_in B：A 在 B 中被操练
 #   hinders / hindered_by —— A hinders B：A 妨碍 B
 #   related —— 默认：相关，类型待作者指定（不虚构关系类型）
-# 管家逻辑尚未建卡，仅文字提及，无链接；财富的种子、管家式传承已建卡，有链接：
+# 管家逻辑、财富的种子、管家式传承均已建卡，有链接：
 related_concepts:
   - name: "Stewardship Logic"
     chinese_name: "管家逻辑"
+    url: "https://8netqueenyuan-star.github.io/thetriuneprism/terms/stewardship-logic.html"
     relation: "related"
   - name: "Wealth as Seed"
     chinese_name: "财富的种子"
@@ -77,7 +78,7 @@ Hypothesis（假设）——作者的分析工具，非圣经原文三分法，�
 
 ## 8. 关联概念 | Related Concepts
 
-- 上位：管家逻辑（文字提及，尚未建卡）——把资源理解为"受托的"，强调忠心、责任、交账；本卡是这一逻辑在看财富时的应用。
+- 上位：[管家逻辑](https://8netqueenyuan-star.github.io/thetriuneprism/terms/stewardship-logic.html)——把资源理解为"受托的"，强调忠心、责任、交账；本卡是这一逻辑在看财富时的应用。
 - 下位：[管家式传承](https://8netqueenyuan-star.github.io/thetriuneprism/terms/stewardship-based-legacy.html)（责任账）——责任账看的是财富怎么用、怎么交接、对别人怎么样；"管家式传承"讲的就是交接：把管理责任、使用原则和对他人的责任一并交接。
 - 贯穿三账：[财富的种子](https://8netqueenyuan-star.github.io/thetriuneprism/terms/wealth-as-seed.html)——这个问题在三本账里每一本都会遇到：来源（财富账）、使用（责任账）、最终交账（永恒账）。"财富的种子"讲的就是财富作为可再投入的资源，在使用中成就了什么。
 - 本卡维度：永恒账（文字提及，无独立卡）——人最终向神交账；这是本卡的第三个维度，不是另一张卡。
@@ -150,7 +151,7 @@ Biblical case:
 
 ## 8. Related Concepts
 
-- Parent: Stewardship Logic (mentioned in text; card not yet built) — resources understood as entrusted, with faithfulness, responsibility, and accountability; this card applies that logic to the way wealth is looked at.
+- Parent: [Stewardship Logic](https://8netqueenyuan-star.github.io/thetriuneprism/terms/stewardship-logic.html) — resources understood as entrusted, with faithfulness, responsibility, and accountability; this card applies that logic to the way wealth is looked at.
 - Subordinate: [Stewardship-based Legacy](https://8netqueenyuan-star.github.io/thetriuneprism/terms/stewardship-based-legacy.html) (the responsibility ledger) — the responsibility ledger looks at how wealth is used, how it is handed over, and how others are treated; "Stewardship-based Legacy" is about the handover: handing over the responsibility of managing, the principles of use, and the responsibility toward others together.
 - Across all three ledgers: [Wealth as Seed](https://8netqueenyuan-star.github.io/thetriuneprism/terms/wealth-as-seed.html) — this question comes up in every one of the three ledgers: source (the wealth ledger), use (the responsibility ledger), and the final account (the eternal ledger). "Wealth as Seed" is about wealth as a resource that can be put back to work, accomplishing something in its use.
 - A dimension of this card: the eternal ledger (mentioned in text; no separate card) — a person will finally give an account to God; this is the third dimension of this card, not another card.
@@ -174,4 +175,4 @@ Biblical case:
 
 ## 修订记录
 
-本卡建于 2026-12-10；2026-12-12 修订定义（财富账看来源与持有，交接归入责任账；财富的种子改为贯穿三账）；状态变更时此处留痕。
+本卡建于 2026-12-10；2026-12-12 修订定义（财富账看来源与持有，交接归入责任账；财富的种子改为贯穿三账）；2026-12-13 管家逻辑建卡，关联概念改为真链接；状态变更时此处留痕。

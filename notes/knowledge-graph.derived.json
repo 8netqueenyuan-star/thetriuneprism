@@ -4,8 +4,8 @@
   "is_source_of_truth": false,
   "source_of_truth": "notes/knowledge-graph.json",
   "derived_from": "notes/knowledge-graph.json",
-  "derived_from_version": "0.2.7",
-  "generated_at": "2026-12-12",
+  "derived_from_version": "0.2.8",
+  "generated_at": "2026-12-13",
   "derivation_rules": [
     "本文件由脚本从 notes/knowledge-graph.json 机械生成，未手工编辑；不要手工改它，要改请改源文件后重新生成。",
     "nodes：源文件全部条目收录，id / label / type / status 直接取自源文件的 id、实体+英文、类型、状态。",
@@ -40,6 +40,12 @@
       "id": "kg-three-ledgers",
       "实体": "三本账",
       "关联原文": "同一份财富的三个观察维度：财富账看来源与持有，责任账看使用、交接与待人，永恒账看向神交账；三个账不是三个阶段，是同时存在的三个维度；财富的种子贯穿三账，管家式传承属责任账",
+      "原因": "非'区别于'型关系，按规则未生成边"
+    },
+    {
+      "id": "kg-stewardship-logic",
+      "实体": "管家逻辑",
+      "关联原文": "把资源理解为受托的：人是管理者，不是终极所有者；三要素忠心、责任、交账；对照所有权逻辑；本卡是三本账共同的前提，管家式传承与财富的种子是其应用；区别于架构管家职分（对象是 AI 系统）与管家的否决（对系统生成答案的拒绝接受）",
       "原因": "非'区别于'型关系，按规则未生成边"
     }
   ],
@@ -162,6 +168,12 @@
       "id": "kg-three-ledgers",
       "label": "三本账 / Three Ledgers",
       "type": "原创概念",
+      "status": "Hypothesis"
+    },
+    {
+      "id": "kg-stewardship-logic",
+      "label": "管家逻辑 / Stewardship Logic",
+      "type": "概念",
       "status": "Hypothesis"
     }
   ],

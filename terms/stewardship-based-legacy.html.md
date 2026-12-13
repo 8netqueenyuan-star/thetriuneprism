@@ -8,10 +8,11 @@ status: "Hypothesis"
 #   exercised_in / exercises —— A exercised_in B：A 在 B 中被操练
 #   hinders / hindered_by —— A hinders B：A 妨碍 B
 #   related —— 默认：相关，类型待作者指定（不虚构关系类型）
-# 管家逻辑、否决权护城河、王朝风险尚未建卡，仅文字提及，无链接；三本账已建卡，有链接：
+# 否决权护城河、王朝风险尚未建卡，仅文字提及，无链接；管家逻辑、三本账已建卡，有链接：
 related_concepts:
   - name: "Stewardship Logic"
     chinese_name: "管家逻辑"
+    url: "https://8netqueenyuan-star.github.io/thetriuneprism/terms/stewardship-logic.html"
     relation: "related"
   - name: "Three Ledgers"
     chinese_name: "三本账"
@@ -77,7 +78,7 @@ Hypothesis（假设）——圣经案例已有，尚缺现实案例的检验。�
 
 ## 8. 关联概念 | Related Concepts
 
-- 上位：管家逻辑（文字提及，尚未建卡）——把资源理解为"受托的"，强调忠心、责任、交账；本卡是这一逻辑在传承上的应用。
+- 上位：[管家逻辑](https://8netqueenyuan-star.github.io/thetriuneprism/terms/stewardship-logic.html)——把资源理解为"受托的"，强调忠心、责任、交账；本卡是这一逻辑在传承上的应用。
 - 上位框架：[三本账](https://8netqueenyuan-star.github.io/thetriuneprism/terms/three-ledgers.html)（本卡属责任账）——三本账是看一份财富的三个维度；本卡讲的是其中责任账里的交接。
 - 平级：否决权护城河（文字提及，尚未建卡）——用制度限制财富动用，保护持有者免于外部围猎；与本卡同属财富管家的制度与传承两面。消歧：否决权护城河不同于[管家的否决](https://8netqueenyuan-star.github.io/thetriuneprism/terms/right-of-refusal.html)；后者指人对系统生成的答案说"我看见了，我不接受"，是一个 AI 时代的主体性概念。两者只是都带"否决"二字，不能混成一个。
 - 对照概念：王朝风险（文字提及，尚未建卡）——财富世袭使后代由能力养成者变为资源依赖者；这是本卡要对照、要避免的样子。
@@ -150,7 +151,7 @@ Biblical case:
 
 ## 8. Related Concepts
 
-- Parent: Stewardship Logic (mentioned in text; card not yet built) — resources understood as entrusted, with faithfulness, responsibility, and accountability; this card applies that logic to legacy.
+- Parent: [Stewardship Logic](https://8netqueenyuan-star.github.io/thetriuneprism/terms/stewardship-logic.html) — resources understood as entrusted, with faithfulness, responsibility, and accountability; this card applies that logic to legacy.
 - Parent framework: [Three Ledgers](https://8netqueenyuan-star.github.io/thetriuneprism/terms/three-ledgers.html) (this card belongs to the responsibility ledger) — the Three Ledgers are three ways of looking at one wealth; this card is about the handover within the responsibility ledger.
 - Peer: Veto Moat (mentioned in text; card not yet built) — using institutional limits on the use of wealth to protect the holder from outside predation; the institutional and legacy sides of stewarding wealth. Disambiguation: a veto moat is not the same as the "[Steward's Refusal](https://8netqueenyuan-star.github.io/thetriuneprism/terms/right-of-refusal.html)." The latter means a person looking at a system-generated answer and saying, "I see it, and I do not accept it" — a concept about human agency in the AI era. The two only share the word "veto" and must not be merged into one.
 - Contrast: Dynasty Risk (mentioned in text; card not yet built) — hereditary wealth turning descendants from people being formed in capability into people dependent on resources; the outcome this card sets itself against.
@@ -176,4 +177,4 @@ Biblical case:
 
 ## 修订记录
 
-本卡建于 2026-12-10；2026-12-12 回补关联概念三本账链接；状态变更时此处留痕。
+本卡建于 2026-12-10；2026-12-12 回补关联概念三本账链接；2026-12-13 管家逻辑建卡，关联概念改为真链接；状态变更时此处留痕。

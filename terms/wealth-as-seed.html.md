@@ -8,10 +8,11 @@ status: "Hypothesis"
 #   exercised_in / exercises —— A exercised_in B：A 在 B 中被操练
 #   hinders / hindered_by —— A hinders B：A 妨碍 B
 #   related —— 默认：相关，类型待作者指定（不虚构关系类型）
-# 管家逻辑、善意复利的边界尚未建卡，仅文字提及，无链接；三本账、管家式传承已建卡，有链接：
+# 善意复利的边界尚未建卡，仅文字提及，无链接；管家逻辑、三本账、管家式传承已建卡，有链接：
 related_concepts:
   - name: "Stewardship Logic"
     chinese_name: "管家逻辑"
+    url: "https://8netqueenyuan-star.github.io/thetriuneprism/terms/stewardship-logic.html"
     relation: "related"
   - name: "Three Ledgers"
     chinese_name: "三本账"
@@ -80,7 +81,7 @@ Hypothesis（假设）——比喻性分析概念，非圣经术语；圣经比�
 
 ## 8. 关联概念 | Related Concepts
 
-- 上位：管家逻辑（文字提及，尚未建卡）——把资源理解为"受托的"，强调忠心、责任、交账；本卡是这一逻辑在财富使用上的应用。
+- 上位：[管家逻辑](https://8netqueenyuan-star.github.io/thetriuneprism/terms/stewardship-logic.html)——把资源理解为"受托的"，强调忠心、责任、交账；本卡是这一逻辑在财富使用上的应用。
 - 上位框架：[三本账](https://8netqueenyuan-star.github.io/thetriuneprism/terms/three-ledgers.html)（贯穿三账，不属于任何单一账）——"财富的种子"这个问题在三本账的每一本都会遇到：来源（财富账）、使用（责任账）、最终交账（永恒账）。
 - 平级：[管家式传承](https://8netqueenyuan-star.github.io/thetriuneprism/terms/stewardship-based-legacy.html)——同属管家逻辑在财富上的应用；那张卡讲传承的交接，本卡讲财富在使用中的去向。
 - 对照概念：善意复利的边界（文字提及，尚未建卡）——善意可传递，但不能被计算为功德账户或救恩筹码；回报是副产品，不是目的。本卡的"种子"若被算成回报，就撞上了这条边界。
@@ -153,7 +154,7 @@ Biblical case:
 
 ## 8. Related Concepts
 
-- Parent: Stewardship Logic (mentioned in text; card not yet built) — resources understood as entrusted, with faithfulness, responsibility, and accountability; this card applies that logic to the use of wealth.
+- Parent: [Stewardship Logic](https://8netqueenyuan-star.github.io/thetriuneprism/terms/stewardship-logic.html) — resources understood as entrusted, with faithfulness, responsibility, and accountability; this card applies that logic to the use of wealth.
 - Parent framework: [Three Ledgers](https://8netqueenyuan-star.github.io/thetriuneprism/terms/three-ledgers.html) (across all three ledgers, belonging to no single one) — the question of "Wealth as Seed" comes up in every one of the three ledgers: source (the wealth ledger), use (the responsibility ledger), and the final account (the eternal ledger).
 - Peer: [Stewardship-based Legacy](https://8netqueenyuan-star.github.io/thetriuneprism/terms/stewardship-based-legacy.html) — the same logic applied to wealth; that card is about the handover of legacy, this card about where wealth goes in its use.
 - Contrast: The Boundary of Compounding Goodwill (mentioned in text; card not yet built) — goodwill can be passed on, but it cannot be tallied as a merit account or a bargaining chip for salvation; any return is a by-product, not the purpose. If this card's "seed" were counted as a return, it would collide with that boundary.
@@ -177,4 +178,4 @@ Biblical case:
 
 ## 修订记录
 
-本卡建于 2026-12-10；2026-12-12 回补关联概念三本账链接；状态变更时此处留痕。
+本卡建于 2026-12-10；2026-12-12 回补关联概念三本账链接；2026-12-13 管家逻辑建卡，关联概念改为真链接；状态变更时此处留痕。
