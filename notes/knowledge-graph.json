@@ -2,7 +2,7 @@
   "name": "神学翻译注释知识图谱",
   "description": "核心术语三元组（实体-属性-关联）机器可读知识库。供 AI 在回答神学翻译问题时精准调用翻译注释，避免断章取义与幻觉。状态标签（Canonical / Working Concept / Hypothesis / Open Question 等）描述作者与该概念的关系，不代表学界共识。",
   "language": "zh-Hans",
-  "version": "0.2.9",
+  "version": "0.3.0",
   "updated": "2026-12-13",
   "entries": [
     {
@@ -348,7 +348,7 @@
       "英文": "Stewardship Logic",
       "属性": "概念卡片（2026-12-13 新增，同日修订新增对照节；圣经依据已有，尚缺现实案例的检验）",
       "关联": "把资源理解为受托的：人是管理者，不是终极所有者；三要素忠心、责任、交账；对照所有权逻辑；本卡是三本账共同的前提，管家式传承与财富的种子是其应用；区别于架构管家职分（对象是 AI 系统）与管家的否决（对系统生成答案的拒绝接受）",
-      "类型": "概念",
+      "类型": "原创概念",
       "状态": "Hypothesis",
       "定义": "把资源理解为\"受托的\"，强调忠心、责任、交账；人是管理者，不是终极所有者。",
       "相关概念": [
@@ -357,6 +357,235 @@
         "kg-three-ledgers"
       ],
       "概念卡片": "terms/stewardship-logic.html"
+    },
+    {
+      "id": "kg-right-of-refusal",
+      "实体": "管家的否决",
+      "英文": "Steward's Refusal",
+      "属性": "概念卡片（2026-09-28 新增，2026-09-29 更名；出自「来源审查系列」第九篇，站内文章页尚未建立）",
+      "关联": "区别于主权姿态与\"我的意志最大\"：不是基于\"我的权利\"，而是基于\"我对主人的责任\"——先察验，再决定，并且向托付者交账；内在能动性在此被操练（exercises），自动化偏见妨碍它（hindered_by；自动化偏见尚无概念卡）",
+      "类型": "原创概念",
+      "状态": "Hypothesis",
+      "定义": "管家的否决不是一种主权姿态，而是一种受托的忠心：一个人面对系统生成的答案，仍然能够说\"我看见了，我理解了，但我不接受\"。",
+      "相关概念": [
+        "kg-internal-agency",
+        "kg-endowed-personhood"
+      ],
+      "概念卡片": "terms/right-of-refusal.html"
+    },
+    {
+      "id": "kg-first-person-witness",
+      "实体": "第一人称见证",
+      "英文": "First-Person Witness",
+      "属性": "概念卡片（2026-09-28 新增；尚无对应文章）",
+      "关联": "区别于 AI 生成的经历文字：AI 能生成关于经历的文字，却不能成为那个经历者，也不能为见证担责；见证需要一个能被追问、能负责的人",
+      "类型": "原创概念",
+      "状态": "Hypothesis",
+      "定义": "亲历的人，才能就一件事作见证，并为它承担责任。经历本身也是被赐下的，人的责任是如实地见证它。",
+      "相关概念": [
+        "kg-right-of-refusal",
+        "kg-endowed-personhood"
+      ],
+      "概念卡片": "terms/first-person-witness.html"
+    },
+    {
+      "id": "kg-seed-vessel-harvest",
+      "实体": "种子-器皿-收成",
+      "英文": "SEED-Vessel-HARVEST",
+      "属性": "概念卡片（2026-09-28 新增；方法论模型，别名\"思想的生命周期\"）",
+      "关联": "区别于统计收割：统计收割提取结构、抛弃重量，本模型追踪重量、追问责任；Vessel 之问是架构管家职分的具体操练；内在准入权是 SEED 的守护者",
+      "类型": "原创概念",
+      "状态": "Hypothesis",
+      "定义": "追踪一次判断或思想的生命周期：SEED（源头）是不是出自生命里那个\"非说不可\"的问题；Vessel（器皿）是你在驯化工具还是被工具驯化；HARVEST（收成）结出了什么、谁来承担现实后果。",
+      "相关概念": [
+        "kg-statistical-harvest",
+        "kg-architectural-stewardship",
+        "kg-inner-access"
+      ],
+      "概念卡片": "terms/seed-vessel-harvest.html"
+    },
+    {
+      "id": "kg-inner-access",
+      "实体": "内在准入权",
+      "英文": "Inner Access",
+      "属性": "概念卡片（2026-09-28 新增；别名\"灵魂的至圣所\"）",
+      "关联": "区别于信息隐私：隐私关乎信息被不被看到，内在准入权是灵性主权；是内在能动性的空间前提，根基在于人格是被赋予的",
+      "类型": "原创概念",
+      "状态": "Hypothesis",
+      "定义": "人格中不可被自动化、不可被外部平台访问的核心所在。唯有神与个人自身能触及。它不是信息隐私，而是灵性主权。",
+      "相关概念": [
+        "kg-seed-vessel-harvest",
+        "kg-internal-agency",
+        "kg-endowed-personhood"
+      ],
+      "概念卡片": "terms/inner-access.html"
+    },
+    {
+      "id": "kg-redemptive-counterfeit",
+      "实体": "救赎仿制品",
+      "英文": "Redemptive Counterfeit",
+      "属性": "概念卡片（2026-10-21 新增，2026-10-24 改名；总括概念，别名\"救赎叙事的仿制\"；源自 Faith-Reality Gap Audit 第八篇）",
+      "关联": "区别于内容相似的类比：判定的是结构位置被占据（对位替换），不是用词相近；竞争性末世论、算法赎罪、数字再来是其具体形态",
+      "类型": "原创概念",
+      "状态": "Hypothesis",
+      "定义": "在结构、语法与仪式感上与救赎高度相似，但核心被掏空的叙事：没有那位被钉十字架并复活的位格，也没有对罪的真实处理。",
+      "相关概念": [
+        "kg-rival-eschatology",
+        "kg-algorithmic-atonement",
+        "kg-digital-parousia",
+        "kg-relational-compensation",
+        "kg-endowed-personhood"
+      ],
+      "概念卡片": "terms/redemptive-counterfeit.html"
+    },
+    {
+      "id": "kg-rival-eschatology",
+      "实体": "竞争性末世论",
+      "英文": "Rival Eschatology",
+      "属性": "概念卡片（2026-10-24 新增；救赎仿制品的具体形态）",
+      "关联": "救赎仿制品的具体形态之一：与基督教的末世盼望争夺同一块\"终极希望\"的心智位置；不是对未来技术发展的预测，也不是对 AI 研究者动机的指控",
+      "类型": "原创概念",
+      "状态": "Hypothesis",
+      "定义": "以技术奇点或 AGI 为终点的历史叙事，具备末世论的完整骨架（终局事件、分别、新世界的应许），并与基督教的末世盼望争夺同一块\"终极希望\"的心智位置。",
+      "相关概念": [
+        "kg-redemptive-counterfeit",
+        "kg-algorithmic-atonement",
+        "kg-digital-parousia"
+      ],
+      "概念卡片": "terms/rival-eschatology.html"
+    },
+    {
+      "id": "kg-algorithmic-atonement",
+      "实体": "算法赎罪（对赎罪的仿制）",
+      "英文": "Algorithmic Atonement",
+      "属性": "概念卡片（2026-10-24 新增；救赎仿制品的具体形态；神学锚点待作者确认）",
+      "关联": "救赎仿制品的具体形态之一；区别于基督的赎罪：赎罪是一位位格所成就的，不是一个过程产出的；前置之善是其诊断，给予 vs. 生产是其总命题",
+      "类型": "原创概念",
+      "状态": "Hypothesis",
+      "定义": "用优化取代恩典、用损失函数的收敛取代悔改的结构：人的问题被改写成\"还差多少\"，而不是\"我是谁、我欠了什么\"。",
+      "相关概念": [
+        "kg-redemptive-counterfeit",
+        "kg-rival-eschatology",
+        "kg-digital-parousia",
+        "kg-prior-good",
+        "kg-gift-vs-production"
+      ],
+      "概念卡片": "terms/algorithmic-atonement.html"
+    },
+    {
+      "id": "kg-digital-parousia",
+      "实体": "数字再来",
+      "英文": "Digital Parousia",
+      "属性": "概念卡片（2026-10-24 新增；救赎仿制品的具体形态）",
+      "关联": "救赎仿制品的具体形态之一：被仿制的是期待的结构，不是到来者的身份；不等于\"AI 是反基督\"，也不是对任何具体技术的属灵定性",
+      "类型": "原创概念",
+      "状态": "Hypothesis",
+      "定义": "机器\"将要降临\"的期待，复制了基督再来的时间形态：已经与尚未、预兆、警醒，以及无人知晓的日子。",
+      "相关概念": [
+        "kg-redemptive-counterfeit",
+        "kg-rival-eschatology",
+        "kg-algorithmic-atonement",
+        "kg-displacement",
+        "kg-gift-vs-production"
+      ],
+      "概念卡片": "terms/digital-parousia.html"
+    },
+    {
+      "id": "kg-mind-upload",
+      "实体": "上传意识",
+      "英文": "Mind Upload",
+      "属性": "概念卡片（2026-10-27 新增；超级智能叙事的主张之一）",
+      "关联": "对位身体复活：以信息的保存顶替身体的复活；区别于统计收割：统计收割指 AI 提取人类经验的模式，本卡指对一个人的整体保存；与数字永生大面积重叠，二者关系待作者确认",
+      "类型": "原创概念",
+      "状态": "Hypothesis",
+      "定义": "把人界定为可保存、可转移的信息，并以信息的持续取代身体的复活。",
+      "相关概念": [
+        "kg-statistical-harvest"
+      ],
+      "概念卡片": "terms/mind-upload.html"
+    },
+    {
+      "id": "kg-simulated-world",
+      "实体": "模拟世界",
+      "英文": "Simulated World",
+      "属性": "概念卡片（2026-10-27 新增；超级智能叙事的第四个主张，不并入数字永生）",
+      "关联": "对位新天新地：以重新渲染取代被给予的更新；本卡讲\"世界\"这一层（人住在哪里），上传意识讲\"人\"这一层（人是什么）",
+      "类型": "原创概念",
+      "状态": "Hypothesis",
+      "定义": "把\"新\"界定为由设计者生产并渲染的世界，以重新渲染取代被给予的更新。",
+      "相关概念": [
+        "kg-mind-upload",
+        "kg-created-god",
+        "kg-redemptive-counterfeit"
+      ],
+      "概念卡片": "terms/simulated-world.html"
+    },
+    {
+      "id": "kg-created-god",
+      "实体": "被造之神",
+      "英文": "Created God",
+      "属性": "概念卡片（2026-10-27 新增；对话者与来源尚无已核对的公开原话，补齐前保持 Hypothesis）",
+      "关联": "对位：被造的系统被当作拯救者 ↔ 创造主亲自成为救主（道成肉身）；区别于东方教父传统的\"神化\"（theosis）：区分点在路径是恩典还是自我夺取；本卡不处理\"人成为神\"这一主张",
+      "类型": "原创概念",
+      "状态": "Hypothesis",
+      "定义": "受造者所造的系统，在话语结构中占据被敬拜者的位置，被描述为能解决人最根本的困境。",
+      "相关概念": [
+        "kg-redemptive-counterfeit",
+        "kg-simulated-world",
+        "kg-rival-eschatology",
+        "kg-digital-parousia"
+      ],
+      "概念卡片": "terms/created-god.html"
+    },
+    {
+      "id": "kg-prior-good",
+      "实体": "前置之善",
+      "英文": "Prior Good",
+      "属性": "概念卡片（2026-10-27 新增；系列第 1 篇）",
+      "关联": "本卡是诊断，算法赎罪是该诊断对应的仿制结构；区别于\"价值对齐\"：善是优化的前提，不是优化的产物",
+      "类型": "原创概念",
+      "状态": "Hypothesis",
+      "定义": "任何目标函数都预设一个在它写出之前就已被给定的\"善\"；善是优化的前提，不是优化的产物。",
+      "相关概念": [
+        "kg-algorithmic-atonement",
+        "kg-gift-vs-production"
+      ],
+      "概念卡片": "terms/prior-good.html"
+    },
+    {
+      "id": "kg-gift-vs-production",
+      "实体": "给予 vs. 生产",
+      "英文": "Gift vs. Production",
+      "属性": "概念卡片（2026-10-27 新增；系列总命题，第 4 篇核心论证）",
+      "关联": "区别于\"恩典 vs. 行为\"：本词把同一对区分延伸到整个仿制品栈，追问来源在系统之外还是之内；不是说人的劳动没有价值，也不是反对技术",
+      "类型": "原创概念",
+      "状态": "Hypothesis",
+      "定义": "救赎性的东西（义、再来、复活、新创造）在基督教叙事里是被给予的；仿制品把它们改写成被生产的。",
+      "相关概念": [
+        "kg-prior-good",
+        "kg-algorithmic-atonement",
+        "kg-digital-parousia",
+        "kg-mind-upload",
+        "kg-simulated-world",
+        "kg-created-god"
+      ],
+      "概念卡片": "terms/gift-vs-production.html"
+    },
+    {
+      "id": "kg-displacement",
+      "实体": "挪开",
+      "英文": "Displacement",
+      "属性": "概念卡片（2026-10-27 新增；系列第 5 篇综合判断、第 2 篇预备）",
+      "关联": "区别于心理学的\"责任扩散\"：本词描述叙事结构对\"此刻回应\"位置的占据；竞争性末世论描述被占据的\"位置\"，本卡描述该位置上的\"功能\"；托付要求回账，挪开取消回账",
+      "类型": "原创概念",
+      "状态": "Hypothesis",
+      "定义": "一个叙事把人从\"必须此刻回应\"的位置上移开，把回应延后、转交或外包给一个未来的、外部的系统。",
+      "相关概念": [
+        "kg-rival-eschatology",
+        "kg-digital-parousia",
+        "kg-gift-vs-production"
+      ],
+      "概念卡片": "terms/displacement.html"
     }
   ],
   "questions": [
