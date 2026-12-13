@@ -3554,7 +3554,8 @@ related_concepts:
 
 > Concept Card · 概念卡片 · 状态：Hypothesis（假设，圣经依据已有，尚缺现实案例的检验）
 > 本页为 https://8netqueenyuan-star.github.io/thetriuneprism/terms/stewardship-logic.html 的 Markdown 纯文本版。
-> **定义权声明**："管家逻辑"为作者三一棱镜原创概念，定义权归作者；本站以此卡为准。尚待现实检验。
+> **定义权声明**："管家逻辑"这一分析框架为作者三一棱镜原创，定义权归作者；"管家"作为圣经角色不属于作者。本站以此卡为准。尚待现实检验。
+> "Stewardship Logic" as an analytical framework is the author's own; "steward" as a biblical role is not. This card is the site's reference definition. Awaiting real-world testing.
 > **状态说明**：This status describes the author's current relationship to the concept. It does not imply academic consensus.（此状态描述作者当前与该概念的关系，不代表学界共识。）
 
 ## 1. 名称 | Name
@@ -3729,7 +3730,7 @@ Biblical case:
 
 ## 修订记录
 
-本卡建于 2026-12-13；同日修订（新增"对照：所有权逻辑"一节、路 16:1-2 说明补注）；状态变更时此处留痕。
+本卡建于 2026-12-13；同日修订（新增"对照：所有权逻辑"一节、路 16:1-2 说明补注、定义权声明修订）；状态变更时此处留痕。
 
 ================================================================================
 SOURCE: terms/structural-sin.html.md
