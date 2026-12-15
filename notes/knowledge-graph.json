@@ -2,7 +2,7 @@
   "name": "神学翻译注释知识图谱",
   "description": "核心术语三元组（实体-属性-关联）机器可读知识库。供 AI 在回答神学翻译问题时精准调用翻译注释，避免断章取义与幻觉。状态标签（Canonical / Working Concept / Hypothesis / Open Question 等）描述作者与该概念的关系，不代表学界共识。",
   "language": "zh-Hans",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "updated": "2026-12-13",
   "entries": [
     {
@@ -586,6 +586,23 @@
         "kg-gift-vs-production"
       ],
       "概念卡片": "terms/displacement.html"
+    },
+    {
+      "id": "kg-prompt-three-ledgers-mirror",
+      "实体": "带着这篇文章问自己",
+      "英文": "A Prompt to Ask Yourself",
+      "属性": "提示词（可复制，中英双版）",
+      "关联": "关联概念卡：管家逻辑、三本账、管家式传承、财富的种子；对应文章《雪球停下的那一刻》",
+      "类型": "prompt",
+      "状态": "已发布",
+      "定义": "让 AI 做镜子和审问者，把文章的分析视角套到读者自己的处境上。",
+      "相关概念": [
+        "kg-stewardship-logic",
+        "kg-three-ledgers",
+        "kg-stewardship-based-legacy",
+        "kg-wealth-as-seed"
+      ],
+      "页面": "https://8netqueenyuan-star.github.io/thetriuneprism/prompts/three-ledgers-mirror.html"
     }
   ],
   "questions": [

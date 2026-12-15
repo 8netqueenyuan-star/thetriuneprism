@@ -4,8 +4,8 @@
   "is_source_of_truth": false,
   "source_of_truth": "notes/knowledge-graph.json",
   "derived_from": "notes/knowledge-graph.json",
-  "derived_from_version": "0.3.0",
-  "generated_at": "2026-12-13",
+  "derived_from_version": "0.3.1",
+  "generated_at": "2026-12-15",
   "derivation_rules": [
     "本文件由脚本从 notes/knowledge-graph.json 机械生成，未手工编辑；不要手工改它，要改请改源文件后重新生成。",
     "nodes：源文件全部条目收录，id / label / type / status 直接取自源文件的 id、实体+英文、类型、状态。",
@@ -88,6 +88,12 @@
       "id": "kg-prior-good",
       "实体": "前置之善",
       "关联原文": "本卡是诊断，算法赎罪是该诊断对应的仿制结构；区别于\"价值对齐\"：善是优化的前提，不是优化的产物",
+      "原因": "非'区别于'型关系，按规则未生成边"
+    },
+    {
+      "id": "kg-prompt-three-ledgers-mirror",
+      "实体": "带着这篇文章问自己",
+      "关联原文": "关联概念卡：管家逻辑、三本账、管家式传承、财富的种子；对应文章《雪球停下的那一刻》",
       "原因": "非'区别于'型关系，按规则未生成边"
     }
   ],
@@ -301,6 +307,12 @@
       "label": "挪开 / Displacement",
       "type": "原创概念",
       "status": "Hypothesis"
+    },
+    {
+      "id": "kg-prompt-three-ledgers-mirror",
+      "label": "带着这篇文章问自己 / A Prompt to Ask Yourself",
+      "type": "prompt",
+      "status": "已发布"
     }
   ],
   "edges": [

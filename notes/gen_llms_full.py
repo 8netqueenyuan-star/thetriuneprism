@@ -15,6 +15,7 @@
 收录范围：
 - llms.txt（全站索引，逐字）
 - terms/*.html.md（概念卡片 .md 源码，逐字）
+- prompts/*.html.md（提示词条目 .md 源码，逐字）
 - articles/*.html（文章页，机械 HTML→文本提取；排除 _template.html）
 
 用法：cd ~/workspace/github-hub && python3 notes/gen_llms_full.py
@@ -127,6 +128,13 @@ def main():
             out.append(f.read().rstrip() + "\n")
 
     # 3. 文章页（机械 HTML→文本提取）
+    # 2.5 提示词条目 .md 源码（逐字）
+    for path in sorted(glob.glob("prompts/*.html.md")):
+        html_name = os.path.basename(path).replace(".html.md", ".html")
+        with open(path) as f:
+            out.append(boundary(path, f"{BASE_URL}/prompts/{html_name}", "prompt (.md source, verbatim)"))
+            out.append(f.read().rstrip() + "\n")
+
     for path in sorted(glob.glob("articles/*.html")):
         if os.path.basename(path) == "_template.html":
             continue
