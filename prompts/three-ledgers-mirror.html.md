@@ -3,7 +3,7 @@
 > Prompt · 提示词
 > 本页为 https://8netqueenyuan-star.github.io/thetriuneprism/prompts/three-ledgers-mirror.html 的 Markdown 纯文本版。
 > 用途：让 AI 做镜子和审问者，把文章的分析视角套到读者自己的处境上。
-> 对应文章：《雪球停下的那一刻》/ The Moment the Snowball Stops（链接待补）
+> 对应文章：《雪球停下的那一刻》（中文，https://theologyreflections.substack.com/p/c69）/ The Moment the Snowball Stops（English 链接待补）
 
 ## 怎么用
 
