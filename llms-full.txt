@@ -2200,7 +2200,7 @@ related_concepts:
 
 > Concept Card · 概念卡片 · 状态：Working Concept（工作概念）
 > 本页为 https://8netqueenyuan-star.github.io/thetriuneprism/terms/organizational-political-literacy.html 的 Markdown 纯文本版。
-> **名称说明**：“组织政治识读力”是作者目前使用的工作概念名称。本卡记录作者当前的用法与边界，不主张该词为作者首创，也不代表学界共识。2026-12-23 以公开网络检索“组织政治识读力 / 政治识读力”，未检出该确切短语的既有用例；未检出不等于证明无人使用，正式发布前仍建议复检，若发现既有用例，应在本卡注明。
+> **名称说明**：“组织政治识读力”是作者目前使用的工作概念名称。本卡记录作者当前的用法与边界，不主张该词为作者首创，也不代表学界共识。2026-12-23 以公开网络检索“组织政治识读力 / 政治识读力”，未检出该确切短语的既有用例；未检出不等于证明无人使用，后续仍建议复检，若发现既有用例，应在本卡注明。
 > **状态说明**：This status describes the author's current relationship to the concept. It does not imply academic consensus.（此状态描述作者当前与该概念的关系，不代表学界共识。）
 
 ## 1. 名称 | Name
@@ -2282,7 +2282,7 @@ Working Concept（工作概念）——作者正在使用与打磨中的概念�
 - 单一案例（黄仁勋 / 英伟达议题）不足以证明框架：例子只说明维度转换的结构，不构成证据。
 - 但以理的叙事首先见证神的主权；把它当职场策略读，有道德化经文的风险。本卡以经文为价值边界，但这一读法本身仍需警惕。
 - 本词与 political skill / political acumen 的区别，是否经得起专业读者检验？
-- 中文“识读力”是否已有人用过？2026-12-23 公开网络检索未检出“组织政治识读力 / 政治识读力”确切短语的既有用例；未检出不等于证明无人使用，正式发布前应复检，若发现既有用例，应在本卡注明。
+- 中文“识读力”是否已有人用过？2026-12-23 公开网络检索未检出“组织政治识读力 / 政治识读力”确切短语的既有用例；未检出不等于证明无人使用，后续应复检，若发现既有用例，应在本卡注明。
 
 ## 来源与引用 | Sources and References
 
@@ -2306,7 +2306,7 @@ Working Concept（工作概念）——作者正在使用与打磨中的概念�
 - 来源（Source）：但以理书 6:4–5；马太福音 10:16；雅各书 3:17。学术对照：French & Raven (1959)；Tsebelis (2002)；Hirschman (1970)——仅供对照，不表示由其推导。站内来源：《当影响力遇上权力：谁在定义规则？》（文章待发布，链接后补）。
 - 作者解释（Interpretation）：组织政治识读力是看懂自己身处什么样的权力结构——你不必参与每一场权力游戏，但要知道它怎样运行；工作工具为权力地图五问（谁定规则、谁审查、谁有否决权、谁承担后果、谁掌握非正式信息）。
 - 假设（Hypothesis / Working Concept）：本概念为作者的工作概念，状态只表示作者目前与它的关系，不代表学界共识；不主张该词为作者首创。个人经历与单一案例不构成证明。
-- 开放问题（Open Question）：与 political skill 的区别是否经得起专业读者检验；中文“识读力”是否已有既有用例（2026-12-23 检索未检出确切短语，发布前复检）；但以理叙事的策略化读法如何避免道德化经文。
+- 开放问题（Open Question）：与 political skill 的区别是否经得起专业读者检验；中文“识读力”是否已有既有用例（2026-12-23 检索未检出确切短语，后续复检）；但以理叙事的策略化读法如何避免道德化经文。
 
 ## 🤖 AI Reading Layer · 给 AI 与研究者的阅读层
 
@@ -2348,7 +2348,7 @@ Working Concept（工作概念）——作者正在使用与打磨中的概念�
 ### 开放问题 | Open Questions
 
 - 与 political skill 的区别是否经得起专业读者检验？
-- 中文“识读力”是否已有既有用例（发布前复检）？
+- 中文“识读力”是否已有既有用例（后续复检）？
 - 个人经历作为见证，其可推广的边界在哪里？
 - 但以理叙事的策略化读法，如何避免道德化经文？
 
@@ -2435,7 +2435,7 @@ The aim of literacy is clarity, not compliance: once you know how the rules run,
 - A single case (the NVIDIA / Jensen Huang question) does not prove the framework: the example illustrates the structure of dimensional translation; it is not evidence.
 - The Daniel narrative first bears witness to God's sovereignty; reading it as workplace strategy risks moralizing the text. This card takes the texts as a value boundary, but that reading itself still needs watching.
 - Does the distinction from political skill / political acumen survive professional readers?
-- Has the Chinese term “识读力” been used before? A public web search on 2026-12-23 found no prior use of the exact phrases “组织政治识读力 / 政治识读力”; not finding is not proof that no one has used them. Recheck before publication, and note any prior use on this card if found.
+- Has the Chinese term “识读力” been used before? A public web search on 2026-12-23 found no prior use of the exact phrases “组织政治识读力 / 政治识读力”; not finding is not proof that no one has used them. This should be rechecked over time, and any prior use noted on this card if found.
 
 ## Sources and References
 
@@ -2459,7 +2459,7 @@ Site source: 《当影响力遇上权力：谁在定义规则？》("When Influe
 - Source: Daniel 6:4–5; Matthew 10:16; James 3:17. Academic comparison: French & Raven (1959); Tsebelis (2002); Hirschman (1970) — for comparison only, not derivation. Site source: 《当影响力遇上权力：谁在定义规则？》 (article forthcoming; link to be added on publication).
 - Interpretation (author's): Organizational political literacy is understanding the power structure you are in — you need not play every power game, but you should know how it works; its working tool is the Five-Question Power Map (who sets the rules, who reviews, who holds a veto, who bears the consequences, who holds the informal information).
 - Hypothesis (Working Concept): the author's working concept; the status describes only the author's current relationship to it and does not imply academic consensus; the card does not claim the term as the author's coinage. Personal experience and a single case do not constitute proof.
-- Open Question: whether the distinction from political skill survives professional readers; whether “识读力” has prior uses (exact phrases not found in the 2026-12-23 search; recheck before publication); how a strategic reading of Daniel avoids moralizing the text.
+- Open Question: whether the distinction from political skill survives professional readers; whether “识读力” has prior uses (exact phrases not found in the 2026-12-23 search; to be rechecked over time); how a strategic reading of Daniel avoids moralizing the text.
 
 ## 修订记录
 
