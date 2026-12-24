@@ -151,6 +151,8 @@
 
 - [管家逻辑 / Stewardship Logic](https://8netqueenyuan-star.github.io/thetriuneprism/terms/stewardship-logic.html.md)：把资源理解为"受托的"，强调忠心、责任、交账；人是管理者，不是终极所有者。回答的问题：我手里的资源，我该把它看作"我的"，还是"托付给我的"？状态：Hypothesis（"管家"是圣经角色，"管家逻辑"作为与"所有权逻辑"成对的分析框架是作者的分析工具，非圣经术语；圣经依据已有，尚缺现实案例的检验）。相关概念：管家式传承（应用，下位）、财富的种子（应用，下位）、三本账（框架，本卡是其共同前提）、所有权逻辑（对照，本卡内专节，无独立卡）；消歧：架构管家职分（对象是 AI 系统）、管家的否决（对系统生成答案的拒绝接受）；文字提及：否决权护城河、王朝风险、善意复利的边界（均未建卡）。
 
+- [组织政治识读力 / Organizational Political Literacy](https://8netqueenyuan-star.github.io/thetriuneprism/terms/organizational-political-literacy.html.md)：看懂自己身处什么样的权力结构。你不必参与每一场权力游戏，但要知道它怎样运行。它回应：为什么创造价值的人，不一定拥有决定规则的权力？工作工具：权力地图五问（谁定规则、谁审查、谁有否决权、谁承担后果、谁掌握非正式信息）——整理已有观念的实用工具，不是新理论，不单独建卡。它不是：不是教人站队、讨好或操纵；不是“厚黑学”或办公室政治攻略；不等于适应权力，适应不是最高原则。与 political skill / political acumen 的区别：后者偏向施加影响、经营关系，本概念侧重先看懂、不必先下场，面向不擅长也不喜欢社交的普通人（区别是否经得起专业读者检验，仍开放）。真理根基：但以理书 6:4–5、马太福音 10:16、雅各书 3:17——经文是价值边界，不是职场策略的证明。状态：Working Concept（只表示作者目前与该概念的关系，不代表学界共识；不主张首创）。相关概念：管家逻辑（价值边界）、三一棱镜（视角）；消歧：本文“否决者”（组织里能叫停事情的人）不同于[管家的否决](https://8netqueenyuan-star.github.io/thetriuneprism/terms/right-of-refusal.html.md)（个人对系统生成答案的拒绝接受）；维度翻译（方法，文字提及，未建卡）。学术对照：French & Raven (1959)、Tsebelis (2002)、Hirschman (1970)，仅供对照，不表示由其推导。站内来源：《当影响力遇上权力：谁在定义规则？》（文章待发布，链接后补）。
+
 ### 古典术语汉译辨析
 
 - [ὑπόστασις / hypostasis 汉译辨析](https://8netqueenyuan-star.github.io/thetriuneprism/terms/hypostasis.html.md)：卡帕多西亚教父用法中 hypostasis 与 ousia 的区分，及汉语「位格」「本体」「实质」的对应关系（五段结构样板条目）

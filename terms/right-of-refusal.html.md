@@ -17,6 +17,10 @@ related_concepts:
     chinese_name: "被赋予的人格"
     url: "https://8netqueenyuan-star.github.io/thetriuneprism/terms/endowed-personhood.html"
     relation: "related"
+  - name: "Organizational Political Literacy"
+    chinese_name: "组织政治识读力"
+    url: "https://8netqueenyuan-star.github.io/thetriuneprism/terms/organizational-political-literacy.html"
+    relation: "related"
   - name: "Automation Bias"
     chinese_name: "自动化偏见"
     relation: "hindered_by"
@@ -32,7 +36,7 @@ related_concepts:
 > 本页为 https://8netqueenyuan-star.github.io/thetriuneprism/terms/right-of-refusal.html 的 Markdown 纯文本版。
 > **定义权声明**："管家的否决"为作者三一棱镜原创概念，定义权归作者；定义与边界逐字取自作者原文，不做改写。
 > **状态说明**：This status describes the author's current relationship to the concept. It does not imply academic consensus.（此状态描述作者当前与该概念的关系，不代表学界共识。）
-> 修订记录：本卡创建于 2026-09-28；2026-09-29 更名为"管家的否决 | Steward's Refusal"，定义、真理底座与边界同步修订。
+> 修订记录：本卡创建于 2026-09-28；2026-09-29 更名为"管家的否决 | Steward's Refusal"，定义、真理底座与边界同步修订；2026-12-23 新增与“组织政治识读力”中“否决者”的消歧互链（定义未动）。
 
 ## Term / 术语
 
@@ -87,6 +91,7 @@ AI 给的每个方案都看起来不错，你发现自己总是直接用第一�
 - 内在能动性 / Internal Agency（https://8netqueenyuan-star.github.io/thetriuneprism/terms/internal-agency.html）
 - 被赋予的人格 / Endowed Personhood（https://8netqueenyuan-star.github.io/thetriuneprism/terms/endowed-personhood.html）
 - 自动化偏见 / Automation Bias（概念卡尚未建立，暂不设链接）
+- 消歧：[组织政治识读力 / Organizational Political Literacy](https://8netqueenyuan-star.github.io/thetriuneprism/terms/organizational-political-literacy.html)——本文的“否决”是个人对系统生成答案说“我看见，但我不接受”；该卡的“否决者”是组织里能叫停事情的人。两词相近，所指不同。
 
 ## Related Articles / 相关文章
 
