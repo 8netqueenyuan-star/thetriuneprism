@@ -2,8 +2,8 @@
   "name": "神学翻译注释知识图谱",
   "description": "核心术语三元组（实体-属性-关联）机器可读知识库。供 AI 在回答神学翻译问题时精准调用翻译注释，避免断章取义与幻觉。状态标签（Canonical / Working Concept / Hypothesis / Open Question 等）描述作者与该概念的关系，不代表学界共识。",
   "language": "zh-Hans",
-  "version": "0.3.2",
-  "updated": "2026-12-23",
+  "version": "0.3.3",
+  "updated": "2026-12-26",
   "entries": [
     {
       "id": "kg-001",
@@ -677,6 +677,21 @@
         "q-why-no-say"
       ],
       "备注": "经文是价值边界，不是职场策略的证明；例子只说明维度转换结构，不对任何公司内部决策作断言。"
+    },
+    {
+      "id": "kg-prompt-dimensional-translation-four-dimensions",
+      "实体": "维度翻译：走错路的四个维度",
+      "英文": "Dimensional Translation: Four Dimensions for a Wrong Road",
+      "属性": "提示词（可复制，中英双版）",
+      "关联": "关联概念卡：组织政治识读力（“维度翻译”是该卡的方法，文字提及，未单独建卡）、管家逻辑；对应文章《当影响力遇上权力：谁在定义规则？》（链接待补）",
+      "类型": "prompt",
+      "状态": "已发布",
+      "定义": "发现自己走错路时，让 AI 按技术、商业、人性、国度四个维度陪你看清——先提问，后判断；不安慰，不迎合。",
+      "相关概念": [
+        "kg-organizational-political-literacy",
+        "kg-stewardship-logic"
+      ],
+      "页面": "https://8netqueenyuan-star.github.io/thetriuneprism/prompts/dimensional-translation-four-dimensions.html"
     }
   ],
   "questions": [
