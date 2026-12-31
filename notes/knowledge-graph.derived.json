@@ -4,8 +4,8 @@
   "is_source_of_truth": false,
   "source_of_truth": "notes/knowledge-graph.json",
   "derived_from": "notes/knowledge-graph.json",
-  "derived_from_version": "0.3.3",
-  "generated_at": "2026-12-26",
+  "derived_from_version": "0.3.4",
+  "generated_at": "2026-12-31",
   "derivation_rules": [
     "本文件由脚本从 notes/knowledge-graph.json 机械生成，未手工编辑；不要手工改它，要改请改源文件后重新生成。",
     "nodes：源文件全部条目收录，id / label / type / status 直接取自源文件的 id、实体+英文、类型、状态。",
@@ -105,7 +105,13 @@
     {
       "id": "kg-prompt-dimensional-translation-four-dimensions",
       "实体": "维度翻译：走错路的四个维度",
-      "关联原文": "关联概念卡：组织政治识读力（“维度翻译”是该卡的方法，文字提及，未单独建卡）、管家逻辑；对应文章《当影响力遇上权力：谁在定义规则？》（链接待补）",
+      "关联原文": "关联概念卡：组织政治识读力（“维度翻译”是该卡的方法，文字提及，未单独建卡）、管家逻辑；对应文章《黄仁勋的“厕所”与“教材”》（https://theologyreflections.substack.com/p/52c）",
+      "原因": "非'区别于'型关系，按规则未生成边"
+    },
+    {
+      "id": "kg-prompt-dimensional-translation-power-map",
+      "实体": "维度翻译：看懂你的权力地图",
+      "关联原文": "关联概念卡：组织政治识读力（权力地图五问出自该卡）、管家逻辑；对应文章《当影响力遇上权力：谁在定义规则？》（链接待补）",
       "原因": "非'区别于'型关系，按规则未生成边"
     }
   ],
@@ -335,6 +341,12 @@
     {
       "id": "kg-prompt-dimensional-translation-four-dimensions",
       "label": "维度翻译：走错路的四个维度 / Dimensional Translation: Four Dimensions for a Wrong Road",
+      "type": "prompt",
+      "status": "已发布"
+    },
+    {
+      "id": "kg-prompt-dimensional-translation-power-map",
+      "label": "维度翻译：看懂你的权力地图 / Dimensional Translation: Reading Your Power Map",
       "type": "prompt",
       "status": "已发布"
     }

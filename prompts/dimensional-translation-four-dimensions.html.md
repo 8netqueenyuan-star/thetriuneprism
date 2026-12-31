@@ -3,7 +3,7 @@
 > Prompt · 提示词
 > 本页为 https://8netqueenyuan-star.github.io/thetriuneprism/prompts/dimensional-translation-four-dimensions.html 的 Markdown 纯文本版。
 > 用途：发现自己走错路时，让 AI 按技术、商业、人性、国度四个维度陪你看清——先提问，后判断；不安慰，不迎合。
-> 对应文章：《当影响力遇上权力：谁在定义规则？》（链接待补，文章待发布；其中“维度翻译：一颗芯片，怎样换了五种语言”一章）
+> 对应文章：《黄仁勋的“厕所”与“教材”》（https://theologyreflections.substack.com/p/52c）
 
 ## 怎么用
 
@@ -68,4 +68,4 @@ This is a tool for self-examination, not career, business, or legal advice. The 
 - 组织政治识读力 / Organizational Political Literacy（https://8netqueenyuan-star.github.io/thetriuneprism/terms/organizational-political-literacy.html）——“维度翻译”是该卡的方法（文字提及，未单独建卡）
 - 管家逻辑 / Stewardship Logic（https://8netqueenyuan-star.github.io/thetriuneprism/terms/stewardship-logic.html）——学来的本事向谁交账
 
-修订记录：2026-12-26 首次发布。
+修订记录：2026-12-26 首次发布；2026-12-31 对应文章改为《黄仁勋的“厕所”与“教材”》并补链接。
